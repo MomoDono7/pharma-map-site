@@ -1,10 +1,10 @@
 {
  "ok": true,
- "published_at": "2026-12-08T15:08:56Z",
- "generated_at": "2026-12-08T15:08:55Z",
+ "published_at": "2026-12-08T15:14:58Z",
+ "generated_at": "2026-12-08T15:14:56Z",
  "week": {
   "valid_from": "2026-12-05",
   "valid_to": "2026-12-11"
  },
- "pharmacies": 100
+ "pharmacies": 114
 }

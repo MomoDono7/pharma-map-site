@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:08:55Z",
+ "generated_at": "2026-12-08T15:14:56Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-08T15:08:55.096281+00:00"
+   "fetched_at": "2026-12-08T15:14:56.210398+00:00"
   }
  ],
  "weeks": [
@@ -36,6 +36,12 @@
     "pj_2703",
     "pj_2711",
     "pj_2717",
+    "pj_2718",
+    "pj_2719",
+    "pj_2720",
+    "pj_2721",
+    "pj_2722",
+    "pj_2723",
     "pj_2767",
     "pj_2807",
     "pj_28133",
@@ -66,8 +72,15 @@
     "pj_30197",
     "pj_3022",
     "pj_3023",
+    "pj_3031",
+    "pj_3042",
+    "pj_3050",
+    "pj_3061",
+    "pj_3071",
     "pj_30774",
+    "pj_3081",
     "pj_3085",
+    "pj_3090",
     "pj_3101",
     "pj_3137",
     "pj_3142",
@@ -112,6 +125,7 @@
     "pj_3439",
     "pj_3448",
     "pj_7696",
+    "pj_7704",
     "pj_7705",
     "pj_8673",
     "pj_9246",
@@ -122,21 +136,6 @@
   }
  ],
  "pharmacies": {
-  "pj_30197": {
-   "name": "Pharmacie Amelane",
-   "commune": "yopougon",
-   "area": "Maroc, Yopougon",
-   "address": null,
-   "lat": 5.344099701691058,
-   "lng": -4.103943365567783,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723237835"
-   ],
-   "whatsapp": "+2250595961438",
-   "pharmacist": null,
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-amelane/"
-  },
   "pj_30774": {
    "name": "Pharmacie Lothe",
    "commune": "cocody",
@@ -151,36 +150,6 @@
    "whatsapp": "+2250710420688",
    "pharmacist": null,
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-lothe/"
-  },
-  "pj_9413": {
-   "name": "Pharmacie de la Mairie",
-   "commune": "yopougon",
-   "area": "Selmer, Yopougon",
-   "address": null,
-   "lat": 5.3411515,
-   "lng": -4.0660493,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723524306"
-   ],
-   "whatsapp": "+2250505633643",
-   "pharmacist": null,
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-la-mairie-yopougon/"
-  },
-  "pj_9663": {
-   "name": "Pharmacie du millionnaire",
-   "commune": "yopougon",
-   "area": "Millionnaire, Yopougon",
-   "address": null,
-   "lat": 5.352133299999999,
-   "lng": -4.058713099999999,
-   "geo_source": "exact",
-   "phones": [
-    "+2250101999409"
-   ],
-   "whatsapp": "+2250545455035",
-   "pharmacist": null,
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-millionnaire/"
   },
   "pj_2807": {
    "name": "Pharmacie  Al-Fatih",
@@ -1605,6 +1574,261 @@
    "whatsapp": "+2250787368532",
    "pharmacist": null,
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-rond-point-du-chu/"
+  },
+  "pj_30197": {
+   "name": "Pharmacie Amelane",
+   "commune": "yopougon",
+   "area": "Maroc, Yopougon",
+   "address": "Abidjan, Yopougon Maroc, carrefour Tiken Jah, près de l'école Adjeleba.",
+   "lat": 5.344099701691058,
+   "lng": -4.103943365567783,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723237835"
+   ],
+   "whatsapp": "+2250595961438",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-amelane/"
+  },
+  "pj_2720": {
+   "name": "Pharmacie Anador",
+   "commune": "yopougon",
+   "area": "Maroc, Yopougon",
+   "address": "Abidjan, Yopougon Maroc au niveau du carrefour Anador / face maquis « O Baoulé »",
+   "lat": 5.4103373,
+   "lng": -4.0164236,
+   "geo_source": "exact",
+   "phones": [
+    "+2250709590214"
+   ],
+   "whatsapp": "+2250101350836",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-anador/"
+  },
+  "pj_3031": {
+   "name": "Pharmacie Ananeraie",
+   "commune": "yopougon",
+   "area": "Ananeraie, Yopougon",
+   "address": "Abidjan, Yopougon Ananeraie, ancienne route de Dabou, carrefour oasis, près de la mosquée ananeraie",
+   "lat": 5.3546764,
+   "lng": -4.0999601,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723508732"
+   ],
+   "whatsapp": "+2250748825606",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ananeraie/"
+  },
+  "pj_3042": {
+   "name": "Pharmacie Carrefour Ghandi",
+   "commune": "yopougon",
+   "area": "Koweït, Yopougon",
+   "address": "Abidjan, Yopougon quartier Koweït/ carrefour Ghandi près groupe scolaire Ghandi",
+   "lat": 5.3237143,
+   "lng": -4.0587172,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723527443"
+   ],
+   "whatsapp": "+2250140954069",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-carrefour-ghandi/"
+  },
+  "pj_3061": {
+   "name": "Pharmacie Espérance",
+   "commune": "yopougon",
+   "area": "Niangon Sud, Yopougon",
+   "address": "Abidjan, Yopougon Niangon sud a droite, carrefour Lokoa/ route Academy de la mer terminus bus 39",
+   "lat": 5.3186691,
+   "lng": -4.098493,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723469423"
+   ],
+   "whatsapp": null,
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-esperance-2/"
+  },
+  "pj_3071": {
+   "name": "Pharmacie Léa",
+   "commune": "yopougon",
+   "area": "SIDECI, Yopougon",
+   "address": "Abidjan, Yopougon, Niangon carrefour Corlay (ex Texaco) a cote mairie annexe en face de la poste bus 44 -27 -39",
+   "lat": 5.3271044,
+   "lng": -4.0922051,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723460215"
+   ],
+   "whatsapp": "+2250748202786",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-lea/"
+  },
+  "pj_3081": {
+   "name": "Pharmacie Nankoko",
+   "commune": "yopougon",
+   "area": "Camp militaire, Yopougon",
+   "address": "Abidjan, Yopougon camp militaire entre sapeurs pompiers et CNPS",
+   "lat": 5.3281127,
+   "lng": -4.0634736,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723452480"
+   ],
+   "whatsapp": null,
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-nankoko/"
+  },
+  "pj_3090": {
+   "name": "Pharmacie Sacré Cœur",
+   "commune": "yopougon",
+   "area": "Nouveau quartier, Yopougon",
+   "address": "Abidjan, Yopougon Nouveau quartier, zone de la poste près du top pain",
+   "lat": 5.336318,
+   "lng": -4.0551902,
+   "geo_source": "exact",
+   "phones": [
+    "+2250101444513"
+   ],
+   "whatsapp": "+2250757049990",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sacre-coeur/"
+  },
+  "pj_2718": {
+   "name": "Pharmacie St Ange Emmanuel",
+   "commune": "yopougon",
+   "area": "Sogefiha, Yopougon",
+   "address": "Abidjan, Yopougon Attié terminus bus 47 entre le supermarché Supeco et la mosquée",
+   "lat": 5.340368499999999,
+   "lng": -4.083934299999999,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723486179"
+   ],
+   "whatsapp": "+2250101074853",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-ange-emmanuel/"
+  },
+  "pj_2722": {
+   "name": "Pharmacie St Joseph Académie",
+   "commune": "yopougon",
+   "area": "Académie, Yopougon",
+   "address": "Abidjan, Yopougon Académie des mers a 50 m avant l’école Académie des mers",
+   "lat": 5.3188147,
+   "lng": -4.112925500000001,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723455697"
+   ],
+   "whatsapp": "+2250777983231",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-joseph-academie/"
+  },
+  "pj_2719": {
+   "name": "Pharmacie Zone Micao",
+   "commune": "yopougon",
+   "area": "Micao, Yopougon",
+   "address": "Abidjan, Yopougon zone industrielle,  quartier Micao cité HKB",
+   "lat": 5.3762028,
+   "lng": -4.084776000000001,
+   "geo_source": "exact",
+   "phones": [
+    "+2250152282281"
+   ],
+   "whatsapp": "+2250152103260",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-zone-micao/"
+  },
+  "pj_2721": {
+   "name": "Pharmacie de Sion",
+   "commune": "yopougon",
+   "area": null,
+   "address": "Abidjan, Yopougon SIDECI terminus 42 à 100 m d’IGES Côte d'Ivoire",
+   "lat": 5.3190097,
+   "lng": -4.0797378,
+   "geo_source": "exact",
+   "phones": [
+    "+2250759977372"
+   ],
+   "whatsapp": "+2250102733334",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-sion/"
+  },
+  "pj_9413": {
+   "name": "Pharmacie de la Mairie",
+   "commune": "yopougon",
+   "area": "Selmer, Yopougon",
+   "address": "Abidjan, Yopougon Selmer, 200 de la mairie, face maquis Tantie Margot - ligne bus 30",
+   "lat": 5.3411515,
+   "lng": -4.0660493,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723524306"
+   ],
+   "whatsapp": "+2250505633643",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-la-mairie-yopougon/"
+  },
+  "pj_2723": {
+   "name": "Pharmacie du 16ème",
+   "commune": "yopougon",
+   "area": "SICOGI, Yopougon",
+   "address": "Abidjan, Yopougon SICOGI",
+   "lat": 5.3373893,
+   "lng": -4.071229199999999,
+   "geo_source": "exact",
+   "phones": [
+    "+2250707811707"
+   ],
+   "whatsapp": "+2250707811707",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-16eme/"
+  },
+  "pj_7704": {
+   "name": "Pharmacie du Nouveau marché de Port-Bouët 2",
+   "commune": "yopougon",
+   "area": "Port-Bouët 2, Yopougon",
+   "address": "Abidjan, Yopougon face du nouveau marche de Port-Bouët 2",
+   "lat": 5.346500899999999,
+   "lng": -4.0939854,
+   "geo_source": "exact",
+   "phones": [
+    "+2250586796039"
+   ],
+   "whatsapp": "+2250586796039",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-nouveau-marche-de-port-bouet-2/"
+  },
+  "pj_9663": {
+   "name": "Pharmacie du millionnaire",
+   "commune": "yopougon",
+   "area": "Millionnaire, Yopougon",
+   "address": "Abidjan, Yopougon quartier millionnaire, sur la voie de l’institut des aveugles",
+   "lat": 5.352133299999999,
+   "lng": -4.058713099999999,
+   "geo_source": "exact",
+   "phones": [
+    "+2250101999409"
+   ],
+   "whatsapp": "+2250545455035",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-millionnaire/"
+  },
+  "pj_3050": {
+   "name": "Pharmacie d’Andokoi",
+   "commune": "yopougon",
+   "area": "Andokoi, Yopougon",
+   "address": "Abidjan, Yopougon Andokoi 1er pont a droite, entre centre ivoire couture et collège moderne (ex ceg)",
+   "lat": 5.3623102,
+   "lng": -4.0672605,
+   "geo_source": "exact",
+   "phones": [
+    "+2252723509502"
+   ],
+   "whatsapp": "+2250101475183",
+   "pharmacist": null,
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-dandokoi/"
   }
  }
 }
