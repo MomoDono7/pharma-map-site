@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pharma-map-site/sw.js', { scope: '/pharma-map-site/' })})}
