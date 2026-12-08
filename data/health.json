@@ -1,10 +1,13 @@
 {
  "ok": true,
- "published_at": "2026-12-08T15:21:08Z",
- "generated_at": "2026-12-08T15:21:06Z",
+ "published_at": "2026-12-08T15:33:20Z",
+ "generated_at": "2026-12-08T15:33:20Z",
+ "publisher": "github-actions",
  "week": {
   "valid_from": "2026-12-05",
   "valid_to": "2026-12-11"
  },
- "pharmacies": 114
+ "pharmacies": 114,
+ "collected": 114,
+ "carried_over": {}
 }
