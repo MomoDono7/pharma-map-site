@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "published_at": "2026-12-08T15:08:56Z",
+ "generated_at": "2026-12-08T15:08:55Z",
+ "week": {
+  "valid_from": "2026-12-05",
+  "valid_to": "2026-12-11"
+ },
+ "pharmacies": 100
+}
