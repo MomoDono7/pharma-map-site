@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T08:35:17Z",
+ "generated_at": "2026-12-09T12:05:32Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-09T08:35:17.667446+00:00"
+   "fetched_at": "2026-12-09T12:05:32.445567+00:00"
   }
  ],
  "weeks": [
@@ -1439,7 +1439,7 @@
    "name": "Pharmacie Baltique",
    "commune": "port-bouet",
    "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouet, face à l'abattoir",
+   "address": null,
    "lat": 5.2590817,
    "lng": -3.969036,
    "geo_source": "exact",
@@ -1480,7 +1480,7 @@
    "name": "Pharmacie Vridi-Sir",
    "commune": "port-bouet",
    "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët Vridi cité, entre la cite policière et l’hôpital municipal de Vridi cité",
+   "address": null,
    "lat": 5.262246699999999,
    "lng": -3.9827802,
    "geo_source": "exact",
@@ -1521,7 +1521,7 @@
    "name": "Pharmacie du Phare",
    "commune": "port-bouet",
    "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët, Avenue des Caraïbes près du phare, terminus bus 12",
+   "address": null,
    "lat": 5.251961199999999,
    "lng": -3.958947199999999,
    "geo_source": "exact",
