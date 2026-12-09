@@ -1,8 +1,8 @@
 {
  "ok": true,
- "published_at": "2026-12-09T12:11:29Z",
- "generated_at": "2026-12-09T12:11:27Z",
- "publisher": "pc",
+ "published_at": "2026-12-09T22:32:25Z",
+ "generated_at": "2026-12-09T22:32:24Z",
+ "publisher": "github-actions",
  "week": {
   "valid_from": "2026-12-05",
   "valid_to": "2026-12-11"
