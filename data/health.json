@@ -1,15 +1,19 @@
 {
  "ok": true,
- "published_at": "2026-12-10T12:05:29Z",
- "generated_at": "2026-12-10T12:05:27Z",
+ "published_at": "2026-12-10T12:10:23Z",
+ "generated_at": "2026-12-10T12:09:55Z",
  "publisher": "pc",
  "week": {
   "valid_from": "2026-12-05",
   "valid_to": "2026-12-11",
-  "source": "pagesjaunes"
+  "source": "unppci"
  },
- "pharmacies": 114,
- "collected": 114,
- "weeks_ahead": [],
+ "pharmacies": 120,
+ "collected": 120,
+ "weeks_ahead": [
+  "2026-12-12",
+  "2026-12-19",
+  "2026-12-26"
+ ],
  "carried_over": {}
 }
