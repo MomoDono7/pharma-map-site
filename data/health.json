@@ -1,13 +1,15 @@
 {
  "ok": true,
- "published_at": "2026-12-10T08:34:32Z",
- "generated_at": "2026-12-10T08:34:30Z",
+ "published_at": "2026-12-10T12:05:29Z",
+ "generated_at": "2026-12-10T12:05:27Z",
  "publisher": "pc",
  "week": {
   "valid_from": "2026-12-05",
-  "valid_to": "2026-12-11"
+  "valid_to": "2026-12-11",
+  "source": "pagesjaunes"
  },
  "pharmacies": 114,
  "collected": 114,
+ "weeks_ahead": [],
  "carried_over": {}
 }

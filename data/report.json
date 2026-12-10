@@ -1,0 +1,224 @@
+{
+ "generated_at": "2026-12-10T12:02:29Z",
+ "weeks": [
+  {
+   "id": "2026-12-05",
+   "entries": 120,
+   "methods": {
+    "phone": 103,
+    "name": 16,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Mariama d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250798691355",
+      "+2250574692225"
+     ],
+     "id": "un_987481f77d",
+     "candidate": null,
+     "score": 0.58,
+     "page": 7
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Belleville",
+     "unppci": "anyama",
+     "registry": "adjame",
+     "id": "pj_29675"
+    }
+   ],
+   "crosscheck_pagesjaunes": {
+    "unppci": 120,
+    "pagesjaunes": 114,
+    "common": 114,
+    "only_unppci": [
+     "Pharmacie Akandje",
+     "Pharmacie Bénédictions",
+     "Pharmacie Mariama d'Allokoi",
+     "Pharmacie Tiacoh",
+     "Pharmacie du Cénacle",
+     "Pharmacie les 3 sources"
+    ],
+    "only_pagesjaunes": []
+   }
+  },
+  {
+   "id": "2026-12-12",
+   "entries": 120,
+   "methods": {
+    "phone": 95,
+    "name": 22,
+    "none": 2,
+    "name-global": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie El Rapha Pk 18",
+     "commune": "anyama",
+     "phones": [
+      "+2252724473726",
+      "+2250500000687"
+     ],
+     "id": "un_7530888be2",
+     "candidate": null,
+     "score": 0.62,
+     "page": 8
+    },
+    {
+     "name": "Pharmacie Vie Divine d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250705757690",
+      "+2250501192323"
+     ],
+     "id": "un_b8120bd55f",
+     "candidate": null,
+     "score": 0.55,
+     "page": 14
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19",
+   "entries": 121,
+   "methods": {
+    "phone": 104,
+    "name": 15,
+    "phone+name": 1,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Mariama d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250798691355",
+      "+2250574692225"
+     ],
+     "id": "un_987481f77d",
+     "candidate": null,
+     "score": 0.58,
+     "page": 21
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie de Locodjoro Sarl",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3052"
+    },
+    {
+     "name": "Pharmacie Saint Aubin d'Agbayate",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_27977"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26",
+   "entries": 117,
+   "methods": {
+    "phone": 100,
+    "name": 14,
+    "phone+name": 2,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Vie Divine d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250705757690",
+      "+2250501192323"
+     ],
+     "id": "un_b8120bd55f",
+     "candidate": null,
+     "score": 0.55,
+     "page": 28
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "treichville",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    },
+    {
+     "name": "Pharmacie d'Abobodoume",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3049"
+    },
+    {
+     "name": "Pharmacie Mere de Graces",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_28366"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "document": "garde-novembre-2026.pdf",
+   "sha256": "99034ab0df6a2d0ed75714d31164e063cfd6ae56e90b6987fce2af9ab065d724",
+   "weeks": [
+    "2026-11-07",
+    "2026-11-14",
+    "2026-11-21",
+    "2026-11-28"
+   ],
+   "warnings": [
+    "p.3 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.3 sans téléphone : PHCIE VILLENEUVE",
+    "p.15 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.15 sans téléphone : PHCIE DE L’ALLIANCE AKOUEDO BASKET",
+    "p.15 sans téléphone : PHCIE ANGRE",
+    "p.18 sans téléphone : PHCIE ST HERMANN",
+    "p.21 sans téléphone : PHCIE VILLENEUVE"
+   ]
+  },
+  {
+   "document": "garde-decembre-2026.pdf",
+   "sha256": "683b20ec850bdb25699660e2df02e43ab6271cadcb507dcd70302ed15472b925",
+   "weeks": [
+    "2026-12-05",
+    "2026-12-12",
+    "2026-12-19",
+    "2026-12-26"
+   ],
+   "warnings": [
+    "p.3 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.9 sans téléphone : PHCIE SANTE PLUS WILLIAMSVILLE (EX RAPHA)",
+    "p.17 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.17 sans téléphone : PHCIE VILLENEUVE"
+   ]
+  }
+ ],
+ "summary": {
+  "weeks": 4,
+  "pharmacies": 439,
+  "geo": {
+   "exact": 418,
+   "geocoded": 0,
+   "commune": 21,
+   "None": 0
+  },
+  "unmatched": 5
+ }
+}
