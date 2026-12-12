@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:35:23Z",
+ "generated_at": "2026-12-12T23:11:51Z",
  "weeks": [
   {
    "id": "2026-12-05",
@@ -30,44 +30,18 @@
      "registry": "adjame",
      "id": "pj_29675"
     }
-   ],
-   "crosscheck_pagesjaunes": {
-    "unppci": 120,
-    "pagesjaunes": 114,
-    "common": 114,
-    "only_unppci": [
-     "Pharmacie Akandje",
-     "Pharmacie Bénédictions",
-     "Pharmacie Mariama d'Allokoi",
-     "Pharmacie Tiacoh",
-     "Pharmacie du Cénacle",
-     "Pharmacie les 3 sources"
-    ],
-    "only_pagesjaunes": []
-   }
+   ]
   },
   {
    "id": "2026-12-12",
    "entries": 120,
    "methods": {
-    "phone": 95,
-    "name": 22,
-    "none": 2,
-    "name-global": 1
+    "phone": 103,
+    "name": 15,
+    "name-global": 1,
+    "none": 1
    },
    "unmatched": [
-    {
-     "name": "Pharmacie El Rapha Pk 18",
-     "commune": "anyama",
-     "phones": [
-      "+2252724473726",
-      "+2250500000687"
-     ],
-     "id": "un_7530888be2",
-     "candidate": null,
-     "score": 0.62,
-     "page": 8
-    },
     {
      "name": "Pharmacie Vie Divine d'Allokoi",
      "commune": "yopougon",
@@ -83,12 +57,32 @@
    ],
    "commune_mismatch": [
     {
+     "name": "Pharmacie El Rapha Pk 18",
+     "unppci": "anyama",
+     "registry": "abobo",
+     "id": "pj_30874"
+    },
+    {
      "name": "Pharmacie Sainte Adele",
      "unppci": "attecoube",
      "registry": "yopougon",
      "id": "pj_3168"
     }
-   ]
+   ],
+   "crosscheck_pagesjaunes": {
+    "unppci": 120,
+    "pagesjaunes": 117,
+    "common": 116,
+    "only_unppci": [
+     "Pharmacie Adjamé Santé (Nvlle)",
+     "Pharmacie Résidence Abobo Pk 18",
+     "Pharmacie Vie Divine d'Allokoi",
+     "Pharmacie la providence"
+    ],
+    "only_pagesjaunes": [
+     "Pharmacie concorde PK 18"
+    ]
+   }
   },
   {
    "id": "2026-12-19",
@@ -153,12 +147,6 @@
    ],
    "commune_mismatch": [
     {
-     "name": "Pharmacie Sainte Adele",
-     "unppci": "treichville",
-     "registry": "yopougon",
-     "id": "pj_3168"
-    },
-    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -212,13 +200,13 @@
  ],
  "summary": {
   "weeks": 4,
-  "pharmacies": 439,
+  "pharmacies": 440,
   "geo": {
-   "exact": 418,
+   "exact": 420,
    "geocoded": 0,
-   "commune": 21,
+   "commune": 20,
    "None": 0
   },
-  "unmatched": 5
+  "unmatched": 4
  }
 }

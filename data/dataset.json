@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T00:35:23Z",
+ "generated_at": "2026-12-12T23:11:51Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-12T00:35:23Z"
+   "fetched_at": "2026-12-12T23:11:51Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-12T00:35:23.814244+00:00"
+   "fetched_at": "2026-12-12T23:11:51.227896+00:00"
   }
  ],
  "weeks": [
@@ -214,6 +214,7 @@
     "pj_3076",
     "pj_30762",
     "pj_30775",
+    "pj_30874",
     "pj_3098",
     "pj_3125",
     "pj_3127",
@@ -271,7 +272,6 @@
     "pj_9270",
     "pj_9383",
     "pj_9657",
-    "un_7530888be2",
     "un_b8120bd55f"
    ]
   },
@@ -430,6 +430,7 @@
     "pj_26971",
     "pj_26973",
     "pj_26980",
+    "pj_26993",
     "pj_2710",
     "pj_27404",
     "pj_2759",
@@ -469,7 +470,6 @@
     "pj_3137",
     "pj_3148",
     "pj_3156",
-    "pj_3168",
     "pj_3175",
     "pj_3199",
     "pj_3203",
@@ -616,7 +616,7 @@
    "name": "Pharmacie Spring",
    "commune": "cocody",
    "area": "Riviera 2, Cocody",
-   "address": "RIVIERA 2 SUR LA ROUTE EN ALLANT CHEZ ‘’ALPHA BLONDY’’ DANS L’ALIGNEMENT DU BAR ‘’ELISE VIERA’’",
+   "address": "Abidjan, Cocody Riviera 2, sur la route en allant chez ‘’Alpha Blondy’’ dans l’alignement du bar ‘’Elise Viera’",
    "lat": 5.351764,
    "lng": -3.9717682,
    "geo_source": "exact",
@@ -625,7 +625,7 @@
     "+2250767958823",
     "+2250172079777"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250767958823",
    "pharmacist": "Mme Kouassi épse Kouadio Melanie",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-spring/"
   },
@@ -1377,7 +1377,7 @@
    "name": "Pharmacie Ebena",
    "commune": "cocody",
    "area": null,
-   "address": "COCODY NON LOIN DU CHU/ COURS SECONDAIRE PROTESTANT- COCODY",
+   "address": "Abidjan, Cocody, non loin du CHU / cours secondaire protestant-",
    "lat": 5.3602164,
    "lng": -3.9674371,
    "geo_source": "exact",
@@ -1385,7 +1385,7 @@
     "+2250707797474",
     "+2252722552019"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250707797474",
    "pharmacist": "M. Eba Brice Georges",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-ebena/"
   },
@@ -1406,6 +1406,22 @@
    "whatsapp": null,
    "pharmacist": "Mme Kassou épse Kane Aya Brigitte",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-bonne-sante/"
+  },
+  "pj_26993": {
+   "name": "Pharmacie Sainte Adèle",
+   "commune": "treichville",
+   "area": null,
+   "address": "Abidjan, Treichville facade arrière du marché de Belleville / cote friperie non loin du supermarché Bon prix – pont voltaire",
+   "lat": 5.2920877,
+   "lng": -4.013361,
+   "geo_source": "exact",
+   "phones": [
+    "+2252721254700",
+    "+2250584044446"
+   ],
+   "whatsapp": "+2250584044446",
+   "pharmacist": "Mme Abouya Yayo Mireille",
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-adele/"
   },
   "pj_2700": {
    "name": "Pharmacie Emeraude",
@@ -3958,6 +3974,22 @@
    "pharmacist": "Mme Niamkey Marguerite-Marie Aurore",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-notre-dame-des-victoires/"
   },
+  "pj_30874": {
+   "name": "Pharmacie El Rapha PK 18",
+   "commune": "abobo",
+   "area": null,
+   "address": "Abidjan, Abobo pk18, bois sec, non loin de la cité concorde",
+   "lat": 5.4512988,
+   "lng": -4.0456091,
+   "geo_source": "exact",
+   "phones": [
+    "+2252724473726",
+    "+2250500000687"
+   ],
+   "whatsapp": "+2250500000687",
+   "pharmacist": "M. Felix Martin Adou",
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-el-rapha-pk-18/"
+  },
   "pj_3089": {
    "name": "Pharmacie Roxanne",
    "commune": "yopougon",
@@ -4283,8 +4315,8 @@
    "commune": "treichville",
    "area": null,
    "address": "ANGLE AVENUE 21 RUE 44",
-   "lat": 5.30453,
-   "lng": -4.01021,
+   "lat": 5.306008,
+   "lng": -4.0081051,
    "geo_source": "commune",
    "phones": [
     "+2252721252695",
@@ -4328,7 +4360,7 @@
    "name": "Pharmacie des quais",
    "commune": "treichville",
    "area": null,
-   "address": "TREICHVILLE ZONE PORTUAIRE / GRAND MOULIN",
+   "address": "Abidjan, Treichville zone portuaire, Grand Moulin",
    "lat": 5.3062543,
    "lng": -4.0215165,
    "geo_source": "exact",
@@ -4390,7 +4422,7 @@
    "name": "Pharmacie la vie Zoe",
    "commune": "treichville",
    "area": null,
-   "address": "AVENUE 2 BARREE",
+   "address": "Abidjan, Treichville, Avenue 2, rue 20 barrée",
    "lat": 5.3108125,
    "lng": -4.0100625,
    "geo_source": "exact",
@@ -4429,8 +4461,7 @@
     "+2250758845125",
     "+2250544712131",
     "+2250101026768",
-    "+2252721254700",
-    "+2250584044446"
+    "+2252721254700"
    ],
    "whatsapp": "+2250584044446",
    "pharmacist": "M. Yayo Sagou Patrick Olivier",
@@ -4472,7 +4503,7 @@
    "name": "Grande pharmacie du Commerce SARL",
    "commune": "plateau",
    "area": null,
-   "address": "IMMEUBLE L'EBRIEN/ 24 AV. GENERAL DE GAULLE",
+   "address": "Abidjan, Plateau, immeuble l'Ebrien, 24 av. Général de Gaulle",
    "lat": 5.3176557,
    "lng": -4.0144485,
    "geo_source": "exact",
@@ -5665,7 +5696,7 @@
    "name": "Pharmacie Marie Esther",
    "commune": "cocody",
    "area": "Riviera palmeraie, Cocody",
-   "address": "RIVIERA PALMERAIE / ROSIERS PROGRAMME 4 / ROUTE DU LYCEE SAINT VIATEUR",
+   "address": "Abidjan, Cocody, Riviera palmeraie, rosiers programme 4 / route du lycée Saint viateur",
    "lat": 5.3762143,
    "lng": -3.9607181,
    "geo_source": "exact",
@@ -5674,7 +5705,7 @@
     "+2250779775771",
     "+2252722495323"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250779775771",
    "pharmacist": "M. Yao Koua Duhamel",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-marie-esther/"
   },
@@ -5698,7 +5729,7 @@
    "name": "Pharmacie Mermoz",
    "commune": "cocody",
    "area": null,
-   "address": "AVENUE JEAN MERMOZ / A L'ENTREE DE LA CITE SOGEFIHA",
+   "address": "Abidjan, Cocody, avenue Jean Mermoz / a l'entrée de la cité Sogefiha",
    "lat": 5.3398683,
    "lng": -4.002047,
    "geo_source": "exact",
@@ -6464,8 +6495,8 @@
    "commune": "abobo",
    "area": null,
    "address": "ABOBO PLAQUE II / ENTRE LE MARCHE DE NUIT ET LE CARREFOUR DE LA PLAQUE II",
-   "lat": 5.43125,
-   "lng": -4.01533,
+   "lat": 5.43219,
+   "lng": -4.01539,
    "geo_source": "commune",
    "phones": [
     "+2250709899444",
@@ -7513,22 +7544,6 @@
    "whatsapp": null,
    "pharmacist": "M. Ouattara Progaphehe Issouf",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-centrale-angre/"
-  },
-  "un_7530888be2": {
-   "name": "Pharmacie El Rapha Pk 18",
-   "commune": "anyama",
-   "area": "Anyama",
-   "address": "ABOBO ANYAMA AU QUARTIER BOIS SEC, NON LOIN DE LA CITE CONCORDE",
-   "lat": 5.48292,
-   "lng": -4.05166,
-   "geo_source": "commune",
-   "phones": [
-    "+2252724473726",
-    "+2250500000687"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Felix Martin Adou",
-   "source_url": null
   },
   "un_987481f77d": {
    "name": "Pharmacie Mariama d'Allokoi",
