@@ -1,37 +1,6 @@
 {
- "generated_at": "2026-12-12T23:11:51Z",
+ "generated_at": "2026-12-13T22:56:11Z",
  "weeks": [
-  {
-   "id": "2026-12-05",
-   "entries": 120,
-   "methods": {
-    "phone": 103,
-    "name": 16,
-    "none": 1
-   },
-   "unmatched": [
-    {
-     "name": "Pharmacie Mariama d'Allokoi",
-     "commune": "yopougon",
-     "phones": [
-      "+2250798691355",
-      "+2250574692225"
-     ],
-     "id": "un_987481f77d",
-     "candidate": null,
-     "score": 0.58,
-     "page": 7
-    }
-   ],
-   "commune_mismatch": [
-    {
-     "name": "Pharmacie Belleville",
-     "unppci": "anyama",
-     "registry": "adjame",
-     "id": "pj_29675"
-    }
-   ]
-  },
   {
    "id": "2026-12-12",
    "entries": 120,
@@ -147,6 +116,12 @@
    ],
    "commune_mismatch": [
     {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "treichville",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    },
+    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -199,14 +174,14 @@
   }
  ],
  "summary": {
-  "weeks": 4,
-  "pharmacies": 440,
+  "weeks": 3,
+  "pharmacies": 346,
   "geo": {
-   "exact": 420,
+   "exact": 334,
    "geocoded": 0,
-   "commune": 20,
+   "commune": 12,
    "None": 0
   },
-  "unmatched": 4
+  "unmatched": 3
  }
 }
