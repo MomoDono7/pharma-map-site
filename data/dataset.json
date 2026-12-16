@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T12:12:45Z",
+ "generated_at": "2026-12-16T18:03:05Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-16T12:12:45Z"
+   "fetched_at": "2026-12-16T18:03:05Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-16T12:12:44.435984+00:00"
+   "fetched_at": "2026-12-16T18:03:05.841080+00:00"
   }
  ],
  "weeks": [
@@ -301,7 +301,6 @@
     "pj_26971",
     "pj_26973",
     "pj_26980",
-    "pj_26993",
     "pj_2710",
     "pj_27404",
     "pj_2759",
@@ -341,6 +340,7 @@
     "pj_3137",
     "pj_3148",
     "pj_3156",
+    "pj_3168",
     "pj_3175",
     "pj_3199",
     "pj_3203",
@@ -1152,22 +1152,6 @@
    "whatsapp": null,
    "pharmacist": "Mme Kassou épse Kane Aya Brigitte",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-bonne-sante/"
-  },
-  "pj_26993": {
-   "name": "Pharmacie Sainte Adèle",
-   "commune": "treichville",
-   "area": null,
-   "address": "Abidjan, Treichville facade arrière du marché de Belleville / cote friperie non loin du supermarché Bon prix – pont voltaire",
-   "lat": 5.2920877,
-   "lng": -4.013361,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721254700",
-    "+2250584044446"
-   ],
-   "whatsapp": "+2250584044446",
-   "pharmacist": "Mme Abouya Yayo Mireille",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-adele/"
   },
   "pj_2704": {
    "name": "Pharmacie Epiphanie",
@@ -3484,7 +3468,8 @@
     "+2250758845125",
     "+2250544712131",
     "+2250101026768",
-    "+2252721254700"
+    "+2252721254700",
+    "+2250584044446"
    ],
    "whatsapp": "+2250584044446",
    "pharmacist": "M. Yayo Sagou Patrick Olivier",
