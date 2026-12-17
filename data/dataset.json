@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:05:32Z",
+ "generated_at": "2026-12-17T22:54:43Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-17T12:05:32Z"
+   "fetched_at": "2026-12-17T22:54:43Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-17T12:05:30.864941+00:00"
+   "fetched_at": "2026-12-17T22:54:43.102116+00:00"
   }
  ],
  "weeks": [
@@ -3414,7 +3414,7 @@
    "name": "Pharmacie des quais",
    "commune": "treichville",
    "area": null,
-   "address": "TREICHVILLE ZONE PORTUAIRE / GRAND MOULIN",
+   "address": "Abidjan, Treichville zone portuaire, Grand Moulin",
    "lat": 5.3062543,
    "lng": -4.0215165,
    "geo_source": "exact",
@@ -3461,7 +3461,7 @@
    "name": "Pharmacie la vie Zoe",
    "commune": "treichville",
    "area": null,
-   "address": "AVENUE 2 BARREE",
+   "address": "Abidjan, Treichville, Avenue 2, rue 20 barrée",
    "lat": 5.3108125,
    "lng": -4.0100625,
    "geo_source": "exact",
