@@ -1,16 +1,28 @@
 {
- "generated_at": "2026-12-18T22:52:05Z",
+ "generated_at": "2026-12-19T13:20:13Z",
  "weeks": [
   {
    "id": "2026-12-12",
    "entries": 120,
    "methods": {
-    "phone": 103,
-    "name": 15,
-    "name-global": 1,
-    "none": 1
+    "phone": 95,
+    "name": 22,
+    "none": 2,
+    "name-global": 1
    },
    "unmatched": [
+    {
+     "name": "Pharmacie El Rapha Pk 18",
+     "commune": "anyama",
+     "phones": [
+      "+2252724473726",
+      "+2250500000687"
+     ],
+     "id": "un_7530888be2",
+     "candidate": null,
+     "score": 0.62,
+     "page": 8
+    },
     {
      "name": "Pharmacie Vie Divine d'Allokoi",
      "commune": "yopougon",
@@ -26,39 +38,19 @@
    ],
    "commune_mismatch": [
     {
-     "name": "Pharmacie El Rapha Pk 18",
-     "unppci": "anyama",
-     "registry": "abobo",
-     "id": "pj_30874"
-    },
-    {
      "name": "Pharmacie Sainte Adele",
      "unppci": "attecoube",
      "registry": "yopougon",
      "id": "pj_3168"
     }
-   ],
-   "crosscheck_pagesjaunes": {
-    "unppci": 120,
-    "pagesjaunes": 117,
-    "common": 116,
-    "only_unppci": [
-     "Pharmacie Adjamé Santé (Nvlle)",
-     "Pharmacie Résidence Abobo Pk 18",
-     "Pharmacie Vie Divine d'Allokoi",
-     "Pharmacie la providence"
-    ],
-    "only_pagesjaunes": [
-     "Pharmacie concorde PK 18"
-    ]
-   }
+   ]
   },
   {
    "id": "2026-12-19",
    "entries": 121,
    "methods": {
-    "phone": 104,
-    "name": 15,
+    "phone": 105,
+    "name": 14,
     "phone+name": 1,
     "none": 1
    },
@@ -89,7 +81,23 @@
      "registry": "yopougon",
      "id": "pj_27977"
     }
-   ]
+   ],
+   "crosscheck_pagesjaunes": {
+    "unppci": 121,
+    "pagesjaunes": 113,
+    "common": 113,
+    "only_unppci": [
+     "Pharmacie Akandje",
+     "Pharmacie Les 4 Saisons",
+     "Pharmacie Les Hortensias",
+     "Pharmacie Les Rosiers",
+     "Pharmacie Mariama d'Allokoi",
+     "Pharmacie Niangon Nord",
+     "Pharmacie de la Riviera",
+     "Pharmacie d’Alépé"
+    ],
+    "only_pagesjaunes": []
+   }
   },
   {
    "id": "2026-12-26",
@@ -171,11 +179,11 @@
   "weeks": 3,
   "pharmacies": 347,
   "geo": {
-   "exact": 335,
+   "exact": 334,
    "geocoded": 0,
-   "commune": 12,
+   "commune": 13,
    "None": 0
   },
-  "unmatched": 3
+  "unmatched": 4
  }
 }
