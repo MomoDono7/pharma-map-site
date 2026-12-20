@@ -1,50 +1,6 @@
 {
- "generated_at": "2026-12-19T22:13:03Z",
+ "generated_at": "2026-12-20T13:23:48Z",
  "weeks": [
-  {
-   "id": "2026-12-12",
-   "entries": 120,
-   "methods": {
-    "phone": 95,
-    "name": 22,
-    "none": 2,
-    "name-global": 1
-   },
-   "unmatched": [
-    {
-     "name": "Pharmacie El Rapha Pk 18",
-     "commune": "anyama",
-     "phones": [
-      "+2252724473726",
-      "+2250500000687"
-     ],
-     "id": "un_7530888be2",
-     "candidate": null,
-     "score": 0.62,
-     "page": 8
-    },
-    {
-     "name": "Pharmacie Vie Divine d'Allokoi",
-     "commune": "yopougon",
-     "phones": [
-      "+2250705757690",
-      "+2250501192323"
-     ],
-     "id": "un_b8120bd55f",
-     "candidate": null,
-     "score": 0.55,
-     "page": 14
-    }
-   ],
-   "commune_mismatch": [
-    {
-     "name": "Pharmacie Sainte Adele",
-     "unppci": "attecoube",
-     "registry": "yopougon",
-     "id": "pj_3168"
-    }
-   ]
-  },
   {
    "id": "2026-12-19",
    "entries": 121,
@@ -176,14 +132,14 @@
   }
  ],
  "summary": {
-  "weeks": 3,
-  "pharmacies": 347,
+  "weeks": 2,
+  "pharmacies": 235,
   "geo": {
-   "exact": 334,
+   "exact": 227,
    "geocoded": 0,
-   "commune": 13,
+   "commune": 8,
    "None": 0
   },
-  "unmatched": 4
+  "unmatched": 2
  }
 }

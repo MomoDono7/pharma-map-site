@@ -1,151 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T22:13:03Z",
+ "generated_at": "2026-12-20T13:23:48Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-19T22:13:03Z"
+   "fetched_at": "2026-12-20T13:23:48Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-19T22:13:03.329822+00:00"
+   "fetched_at": "2026-12-20T13:23:48.596497+00:00"
   }
  ],
  "weeks": [
-  {
-   "id": "2026-12-12",
-   "valid_from": "2026-12-12",
-   "valid_to": "2026-12-18",
-   "label": "Du samedi 12 au vendredi 18 décembre 2026",
-   "source": "unppci",
-   "pharmacy_ids": [
-    "pj_10529",
-    "pj_10530",
-    "pj_10576",
-    "pj_11200",
-    "pj_11370",
-    "pj_11828",
-    "pj_2658",
-    "pj_2661",
-    "pj_2671",
-    "pj_26819",
-    "pj_26821",
-    "pj_26823",
-    "pj_26828",
-    "pj_2684",
-    "pj_26978",
-    "pj_26987",
-    "pj_26988",
-    "pj_26990",
-    "pj_2705",
-    "pj_27052",
-    "pj_2706",
-    "pj_2713",
-    "pj_2753",
-    "pj_2761",
-    "pj_2766",
-    "pj_27976",
-    "pj_28015",
-    "pj_2812",
-    "pj_2813",
-    "pj_2816",
-    "pj_2817",
-    "pj_2819",
-    "pj_28261",
-    "pj_28275",
-    "pj_28512",
-    "pj_28671",
-    "pj_2894",
-    "pj_2897",
-    "pj_2899",
-    "pj_29726",
-    "pj_2980",
-    "pj_2981",
-    "pj_2983",
-    "pj_29969",
-    "pj_2999",
-    "pj_3026",
-    "pj_3027",
-    "pj_3029",
-    "pj_3036",
-    "pj_3045",
-    "pj_3058",
-    "pj_3059",
-    "pj_3064",
-    "pj_3067",
-    "pj_30676",
-    "pj_3070",
-    "pj_3073",
-    "pj_3075",
-    "pj_3076",
-    "pj_30762",
-    "pj_30775",
-    "pj_3098",
-    "pj_3125",
-    "pj_3127",
-    "pj_3130",
-    "pj_3143",
-    "pj_3147",
-    "pj_3164",
-    "pj_3168",
-    "pj_3180",
-    "pj_3200",
-    "pj_3207",
-    "pj_3217",
-    "pj_3223",
-    "pj_3235",
-    "pj_3238",
-    "pj_3244",
-    "pj_3249",
-    "pj_3256",
-    "pj_3263",
-    "pj_3267",
-    "pj_3268",
-    "pj_3276",
-    "pj_3282",
-    "pj_3322",
-    "pj_3324",
-    "pj_3325",
-    "pj_3327",
-    "pj_3328",
-    "pj_3335",
-    "pj_3340",
-    "pj_3352",
-    "pj_3356",
-    "pj_3366",
-    "pj_3369",
-    "pj_3372",
-    "pj_3377",
-    "pj_3383",
-    "pj_3385",
-    "pj_3388",
-    "pj_3391",
-    "pj_3393",
-    "pj_3396",
-    "pj_3399",
-    "pj_3417",
-    "pj_3423",
-    "pj_3425",
-    "pj_3432",
-    "pj_3440",
-    "pj_3443",
-    "pj_3445",
-    "pj_3447",
-    "pj_3449",
-    "pj_8671",
-    "pj_9245",
-    "pj_9270",
-    "pj_9383",
-    "pj_9657",
-    "un_7530888be2",
-    "un_b8120bd55f"
-   ]
-  },
   {
    "id": "2026-12-19",
    "valid_from": "2026-12-19",
@@ -420,38 +291,6 @@
    "pharmacist": "M. Gueu Gbeu Parfait",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-forets/"
   },
-  "pj_10529": {
-   "name": "Pharmacie El Rapha de Zoe Bruno",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi carrefour hôpital de Soweto",
-   "lat": 5.2829185,
-   "lng": -3.9514319,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721319343",
-    "+2250787931893",
-    "+2252721206240"
-   ],
-   "whatsapp": "+2250787931893",
-   "pharmacist": "M. Sobro Outou Salomon",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-el-rapha-de-zoe-bruno/"
-  },
-  "pj_10530": {
-   "name": "Pharmacie Bethesda Résidentielle",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marcory, 130 m de la clinique Farah a 200 m du terminus 04",
-   "lat": 5.3096713,
-   "lng": -3.9854727,
-   "geo_source": "exact",
-   "phones": [
-    "+2250102015079"
-   ],
-   "whatsapp": "+2250102015079",
-   "pharmacist": "M. Kouassi Kouakou Raphael",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-bethesda-residentielle/"
-  },
   "pj_10572": {
    "name": "Pharmacie boulevard Y4",
    "commune": "cocody",
@@ -467,23 +306,6 @@
    "whatsapp": "+2250171236556",
    "pharmacist": "Mme Toure Ramatoulaye",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-boulevard-y4/"
-  },
-  "pj_10576": {
-   "name": "Pharmacie Spring",
-   "commune": "cocody",
-   "area": "Riviera 2, Cocody",
-   "address": "RIVIERA 2 SUR LA ROUTE EN ALLANT CHEZ ‘’ALPHA BLONDY’’ DANS L’ALIGNEMENT DU BAR ‘’ELISE VIERA’’",
-   "lat": 5.351764,
-   "lng": -3.9717682,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722431724",
-    "+2250767958823",
-    "+2250172079777"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Kouassi épse Kouadio Melanie",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-spring/"
   },
   "pj_11165": {
    "name": "Pharmacie Esperance",
@@ -501,38 +323,6 @@
    "whatsapp": "+2250778181859",
    "pharmacist": "M. Gohean Doho Bertin",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-esperance-3/"
-  },
-  "pj_11200": {
-   "name": "Pharmacie Saint François",
-   "commune": "abobo",
-   "area": "N'Dotré, Abobo",
-   "address": "Abidjan, Abobo N'dotré, carrefour terre rouge sur l’axe N’dotré stade olympique",
-   "lat": 5.4646239,
-   "lng": -4.0737788,
-   "geo_source": "exact",
-   "phones": [
-    "+2250788677869",
-    "+2250565460576"
-   ],
-   "whatsapp": "+2250565460576",
-   "pharmacist": "M. Kouadio Djaha Alain",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-francois/"
-  },
-  "pj_11370": {
-   "name": "Pharmacie Saints André et Marthe",
-   "commune": "bingerville",
-   "area": null,
-   "address": "Bingerville, Adjamé-Bingerville / face complexe sportif A 100 m de SOCOCE",
-   "lat": 5.351189,
-   "lng": -3.8727744,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724316050",
-    "+2250700778016"
-   ],
-   "whatsapp": "+2250700778016",
-   "pharmacist": "M. Towa Ghislain Stephane",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saints-andre-et-marthe/"
   },
   "pj_11373": {
    "name": "Pharmacie Saint Ambroise",
@@ -598,53 +388,6 @@
    "pharmacist": "M. N'da Patrice Desire",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-espoir-gesco/"
   },
-  "pj_11828": {
-   "name": "Grande pharmacie St Gilbert",
-   "commune": "port-bouet",
-   "area": "Gonzague, Port-Bouët",
-   "address": "GONZAGUE TERRE ROUGE 2 A 50 METRES DE LA GARE SOTRA",
-   "lat": 5.2636368,
-   "lng": -3.8988972,
-   "geo_source": "exact",
-   "phones": [
-    "+2250705998989",
-    "+2252735976878"
-   ],
-   "whatsapp": "+2250705998989",
-   "pharmacist": "M. N'gou Franck Amos",
-   "source_url": "https://pagesjaunes.ci/listing/grande-pharmacie-st-gilbert/"
-  },
-  "pj_2658": {
-   "name": "Pharmacie Eliezer",
-   "commune": "cocody",
-   "area": "Akouédo ancien, Cocody",
-   "address": "Abidjan, Cocody, Riviera Faya carrefour Akouedo zone opération immobilière ATCI",
-   "lat": 5.3634226,
-   "lng": -3.9364946,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722519672",
-    "+2250171494937"
-   ],
-   "whatsapp": "+2250171494937",
-   "pharmacist": "Mme Kone Philomene",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-eliezer/"
-  },
-  "pj_2661": {
-   "name": "Pharmacie de la cité policière",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët cite policière, route de Vridi",
-   "lat": 5.2568214,
-   "lng": -3.9707461,
-   "geo_source": "exact",
-   "phones": [
-    "+2250707075800"
-   ],
-   "whatsapp": "+2250707075800",
-   "pharmacist": "M. Coulibaly Adamfa Sanoussi",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-la-cite-policiere/"
-  },
   "pj_2662": {
    "name": "Pharmacie du marché de Sicogi",
    "commune": "yopougon",
@@ -678,21 +421,6 @@
    "whatsapp": "+2250101052644",
    "pharmacist": "Mme Medeba Yovossi Evelyne",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-meydeba/"
-  },
-  "pj_2671": {
-   "name": "Pharmacie Marie Thérèse d’Adjamé SARL U",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé prolongement hôtel Banfora derrière Fraternité matin non loin de la maternité marie Thérèse Houphouët Boigny",
-   "lat": 5.3470195,
-   "lng": -4.0199239,
-   "geo_source": "exact",
-   "phones": [
-    "+2250789084489"
-   ],
-   "whatsapp": "+2250505624310",
-   "pharmacist": "M. Konan Jules Stephane",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-marie-therese-dadjame-sarl-u/"
   },
   "pj_2674": {
    "name": "Pharmacie Val de grâce",
@@ -776,37 +504,6 @@
    "pharmacist": "Mme. Nasredine épse Abadjinan Marie-Laure",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-amaryllis/"
   },
-  "pj_26823": {
-   "name": "Pharmacie route d’Abatta",
-   "commune": "cocody",
-   "area": null,
-   "address": "Abidjan, Cocody, Abatta, route d’Abatta cité du port autonome d’Abidjan",
-   "lat": 5.3657607,
-   "lng": -3.9267611,
-   "geo_source": "exact",
-   "phones": [
-    "+2250702288222",
-    "+2252724340339"
-   ],
-   "whatsapp": "+2250702288222",
-   "pharmacist": "Mme Benie-Kouame Hioua Clementine",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-route-dabatta/"
-  },
-  "pj_26828": {
-   "name": "Pharmacie Orchid",
-   "commune": "cocody",
-   "area": "E.N.A, Cocody",
-   "address": "Abidjan, Cocody, 2 plateaux,  boulevard latrille carrefour macaci",
-   "lat": 5.3656297,
-   "lng": -3.9971948,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722404275"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Ajami Malack",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-orchid/"
-  },
   "pj_26830": {
    "name": "Pharmacie Sainte Anne Abobo Baoulé",
    "commune": "abobo",
@@ -838,22 +535,6 @@
    "whatsapp": "+2250172534040",
    "pharmacist": "Mme Anoh épse Andoh Assibla Sidonie",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-ems-sante/"
-  },
-  "pj_2684": {
-   "name": "Pharmacie St Antoine",
-   "commune": "marcory",
-   "area": null,
-   "address": "MARCORY ZONE 4 / RUE DR BLANCHARD FACE AU NOUVEAU SIEGE RMO, A 100M DE LA MOSQUEE",
-   "lat": 5.303612,
-   "lng": -3.985395,
-   "geo_source": "commune",
-   "phones": [
-    "+2250788883061",
-    "+2250700000081"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Ajami Firas",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-antoine/"
   },
   "pj_26921": {
    "name": "Pharmacie N’dotré Palmeraie 2",
@@ -1051,22 +732,6 @@
    "pharmacist": "Mme Boa Francoise",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-koweit-marche/"
   },
-  "pj_26978": {
-   "name": "Pharmacie Zanon Pierre",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo Baoulé, route d’Alépé carrefour mosquée en face du supermarché Bon prix",
-   "lat": 5.432427,
-   "lng": -3.988185,
-   "geo_source": "exact",
-   "phones": [
-    "+2250748059189",
-    "+2250748059076"
-   ],
-   "whatsapp": "+2250748059076",
-   "pharmacist": "Mme Zanon Gisele",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-zanon-pierre/"
-  },
   "pj_26980": {
    "name": "Pharmacie le rocher",
    "commune": "cocody",
@@ -1101,58 +766,6 @@
    "pharmacist": "Mme Pillah-Niali épse N'zi Jacqueline",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-les-hortensias/"
   },
-  "pj_26987": {
-   "name": "Pharmacie Kamon N’Sio",
-   "commune": "cocody",
-   "area": "Riviera Abatta, Cocody",
-   "address": "Abidjan, Cocody, Abatta Riviera Ephrata immeuble Symphonium en direction de la cite BNETD et la cite sir en venant du nouveau goudron",
-   "lat": 5.3259656,
-   "lng": -3.9158216,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721524153",
-    "+2250706847553",
-    "+2250171326541",
-    "+2250564306805"
-   ],
-   "whatsapp": "+2250706847553",
-   "pharmacist": "M. Adja Gnamien",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-kamon-nsio/"
-  },
-  "pj_26988": {
-   "name": "Pharmacie Ebena",
-   "commune": "cocody",
-   "area": null,
-   "address": "COCODY NON LOIN DU CHU/ COURS SECONDAIRE PROTESTANT- COCODY",
-   "lat": 5.3602164,
-   "lng": -3.9674371,
-   "geo_source": "exact",
-   "phones": [
-    "+2250707797474",
-    "+2252722552019"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Eba Brice Georges",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ebena/"
-  },
-  "pj_26990": {
-   "name": "Pharmacie Bonne santé",
-   "commune": "cocody",
-   "area": "Agban Gendarmerie, Cocody",
-   "address": "Abidjan, Cocody, 2 plateaux-Agban, route Williamsville",
-   "lat": 5.3570548,
-   "lng": -3.9900902,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722256029",
-    "+2250586579236",
-    "+2250768609205",
-    "+2252722468584"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Kassou épse Kane Aya Brigitte",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-bonne-sante/"
-  },
   "pj_26993": {
    "name": "Pharmacie Sainte Adèle",
    "commune": "treichville",
@@ -1184,22 +797,6 @@
    "pharmacist": "M. Aka Eboukele",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-epiphanie/"
   },
-  "pj_2705": {
-   "name": "Pharmacie Elkanah",
-   "commune": "yopougon",
-   "area": "Sogefiha, Yopougon",
-   "address": "Abidjan, Yopougon Sogefiha, carrefour canal, face immeuble canal a 450 m de la station petro ivoire",
-   "lat": 5.335359,
-   "lng": -4.0877603,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723508819",
-    "+2250141414696"
-   ],
-   "whatsapp": "+2250141414696",
-   "pharmacist": "M. Toure Wangoyo Ange",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-elkanah/"
-  },
   "pj_27050": {
    "name": "Pharmacie marché Valentin",
    "commune": "abobo",
@@ -1216,40 +813,6 @@
    "whatsapp": "+2250700449449",
    "pharmacist": "M. Emieme Daniel",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-marche-valentin/"
-  },
-  "pj_27052": {
-   "name": "Pharmacie Marina",
-   "commune": "bingerville",
-   "area": null,
-   "address": "Bingerville, cité Marina carrefour syndicat",
-   "lat": 5.3663285,
-   "lng": -3.9089763,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722270492",
-    "+2250797166499",
-    "+2250140087421"
-   ],
-   "whatsapp": "+2250797166499",
-   "pharmacist": "Mme Gauly Marie Claire",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-marina/"
-  },
-  "pj_2706": {
-   "name": "Pharmacie Marché Locodjro",
-   "commune": "yopougon",
-   "area": "Toit rouge, Yopougon",
-   "address": "Abidjan, Yopougon Toit rouge, Jean Paul 2, dans la zone du groupe scolaire Belle Marise et du marché Locodjro",
-   "lat": 5.3299132,
-   "lng": -4.0450236,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723450015",
-    "+2250142846877",
-    "+2250777182687"
-   ],
-   "whatsapp": "+2250777182687",
-   "pharmacist": "M. Abouanou Koffi Vincent",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-marche-locodjro/"
   },
   "pj_2710": {
    "name": "Pharmacie B.S.A",
@@ -1282,23 +845,6 @@
    "whatsapp": "+2250142292955",
    "pharmacist": "Mme M'bimbe Adeline Doffonsou",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-kannien/"
-  },
-  "pj_2713": {
-   "name": "Pharmacie des nations",
-   "commune": "cocody",
-   "area": "7ème tranche, Cocody",
-   "address": "Abidjan, Cocody Angré 7eme tranche / zone commissariat du 22eme arrondissement entre la SODECI",
-   "lat": 5.3967233,
-   "lng": -3.9895901,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722422300",
-    "+2250758094754",
-    "+2250757117437"
-   ],
-   "whatsapp": "+2250758094754",
-   "pharmacist": "M. Yao Djevier Jean-Claude",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-nations/"
   },
   "pj_2715": {
    "name": "Pharmacie St Joseph Artisan",
@@ -1348,22 +894,6 @@
    "whatsapp": "+2250101033534",
    "pharmacist": "Mme Kaudjhis Regina Claude",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-nouvelle-vie/"
-  },
-  "pj_2753": {
-   "name": "Pharmacie CYD Niko",
-   "commune": "cocody",
-   "area": "Riviera 3-4-5, Cocody",
-   "address": "Abidjan, Cocody, Riviera 5 / Bd Mitterrand face petit portail de la cite génie 2000",
-   "lat": 5.3709963,
-   "lng": -3.9346241,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722476927",
-    "+2250777000076"
-   ],
-   "whatsapp": "+2250777000076",
-   "pharmacist": "Mme Anon Aguie R. Yolande. épse Amin",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-cyd-niko/"
   },
   "pj_2755": {
    "name": "Pharmacie Les Jardins d’Eden",
@@ -1430,23 +960,6 @@
    "pharmacist": "Mme Ahouti-Kouame Danielle",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-biabou-mosquee/"
   },
-  "pj_2761": {
-   "name": "Pharmacie marché d’Akeikoi",
-   "commune": "abobo",
-   "area": "Akeikoi, Abobo",
-   "address": "Abidjan, Abobo Akéïkoi, Marché Akéïkoi",
-   "lat": 5.4495106,
-   "lng": -4.0135506,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724390035",
-    "+2250749682322",
-    "+2250155596398"
-   ],
-   "whatsapp": "+2250749682322",
-   "pharmacist": "Mme Konate Aramatou",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-marche-dakeikoi/"
-  },
   "pj_2763": {
    "name": "Pharmacie Schiba",
    "commune": "adjame",
@@ -1494,22 +1007,6 @@
    "pharmacist": "M. Seka Y. Claude Richard",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-rehoboth-dattecoube/"
   },
-  "pj_2766": {
-   "name": "Pharmacie d’Attécoubé",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Attécoubé grand carrefour d’attecoube face feux tricolores / entree bus 04",
-   "lat": 5.3508779,
-   "lng": -4.0317662,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720380774",
-    "+2250101468485"
-   ],
-   "whatsapp": "+2250101468485",
-   "pharmacist": "M. Dosso Ganouho",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-dattecoube/"
-  },
   "pj_27849": {
    "name": "Pharmacie Notre Dame de la Nativité",
    "commune": "bingerville",
@@ -1524,23 +1021,6 @@
    "whatsapp": null,
    "pharmacist": "M. Djama Roger",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-notre-dame-de-la-nativite/"
-  },
-  "pj_27976": {
-   "name": "Pharmacie de Gesco fourrière (Grande)",
-   "commune": "yopougon",
-   "area": "Gesco, Yopougon",
-   "address": "Abidjan, Yopougon Gesco, a 100 m de la fourrière au pied du nouvel échangeur",
-   "lat": 5.3669829,
-   "lng": -4.0964903,
-   "geo_source": "exact",
-   "phones": [
-    "+2252523008156",
-    "+2250500164848",
-    "+2250712466623"
-   ],
-   "whatsapp": "+2250500164848",
-   "pharmacist": "M. Kouame Kouakou Samuel",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-gesco-fourriere-grande/"
   },
   "pj_27977": {
    "name": "Pharmacie Saint Aubin d’Agbayaté",
@@ -1571,53 +1051,6 @@
    "whatsapp": "+2250712386831",
    "pharmacist": "M. Bassa Kouadio Martial",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-carrefour-kobakro/"
-  },
-  "pj_28015": {
-   "name": "Pharmacie Saint Michel Archange",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët, Irho, rue carrefour motard près de l’EPP Houphouët Boigny d’Irho",
-   "lat": 5.260015,
-   "lng": -3.9013186,
-   "geo_source": "exact",
-   "phones": [
-    "+2250759529874"
-   ],
-   "whatsapp": "+2250759529874",
-   "pharmacist": "Mme Kassi Vanessa Frederique Affoh",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-michel-archange/"
-  },
-  "pj_2812": {
-   "name": "Pharmacie Carrefour N’dotré",
-   "commune": "abobo",
-   "area": "N'Dotré, Abobo",
-   "address": "Abidjan, Abobo N'dotré, gd carrefour N'dotré / a 20 m de la voie non bitumée",
-   "lat": 5.4434011,
-   "lng": -4.0708799,
-   "geo_source": "exact",
-   "phones": [
-    "+2250140072768",
-    "+2250586479387"
-   ],
-   "whatsapp": "+2250586479387",
-   "pharmacist": "Mme Ogoumond Chimene Tano",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-carrefour-ndotre/"
-  },
-  "pj_2813": {
-   "name": "Pharmacie Résidence Abobo Pk 18",
-   "commune": "abobo",
-   "area": "Pk 18 Agoueto, Abobo",
-   "address": "Abidjan, Abobo Pk18, autoroute d’Anyama, carrefour ancien marche entrée cite SICOGI",
-   "lat": 5.4485906,
-   "lng": -4.0488354,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758602612",
-    "+2250767251585"
-   ],
-   "whatsapp": "+2250767251585",
-   "pharmacist": "Mme Traore Salimata épse Ouattara",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-residence-abobo-pk-18/"
   },
   "pj_28133": {
    "name": "Pharmacie Elie Faustine",
@@ -1666,40 +1099,6 @@
    "pharmacist": "Mme Mourad Hanna épse Konan",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-firdaous/"
   },
-  "pj_2816": {
-   "name": "Grande Pharmacie de Gbagba",
-   "commune": "bingerville",
-   "area": null,
-   "address": "Bingerville, Gbagba petit paris / face église Presbyterienne",
-   "lat": 5.3503589,
-   "lng": -3.8757119,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724381074",
-    "+2250787738984",
-    "+2250153053954"
-   ],
-   "whatsapp": "+2250787738984",
-   "pharmacist": "M. Tanoh Djindou Thimothee",
-   "source_url": "https://pagesjaunes.ci/listing/grande-pharmacie-de-gbagba/"
-  },
-  "pj_2817": {
-   "name": "Pharmacie du Futur",
-   "commune": "cocody",
-   "area": "Riviera palmeraie, Cocody",
-   "address": "Abidjan, Cocody, Riviera Palmeraie, Bd Mitterrand / immeuble Mariam /a cote Socoprix riviera palmeraie triangle zone des impôts",
-   "lat": 5.362015,
-   "lng": -3.9570971,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722474157",
-    "+2250777337902",
-    "+2250143339975"
-   ],
-   "whatsapp": "+2250777337902",
-   "pharmacist": "M. Toure Issouf",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-futur/"
-  },
   "pj_2818": {
    "name": "Pharmacie Ephrata",
    "commune": "cocody",
@@ -1715,22 +1114,6 @@
    "whatsapp": "+2250777369010",
    "pharmacist": "Mme Doumatey Sylvie épse Soppi",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-ephrata/"
-  },
-  "pj_2819": {
-   "name": "Pharmacie Cités Synacassi SARL",
-   "commune": "cocody",
-   "area": "Riviera 3-4-5, Cocody",
-   "address": "Abidjan, Cocody Riviera 3,  Synacassci route de Mbadon",
-   "lat": 5.346601,
-   "lng": -3.9453457,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758141405",
-    "+2252522001315"
-   ],
-   "whatsapp": "+2250758141405",
-   "pharmacist": "M. Boni Herve",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-cites-synacassi-sarl/"
   },
   "pj_2820": {
    "name": "Pharmacie Ste Clémentine",
@@ -1765,38 +1148,6 @@
    "whatsapp": null,
    "pharmacist": "M. Drame Youssouf",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-el-olam/"
-  },
-  "pj_28261": {
-   "name": "Pharmacie du patrimoine",
-   "commune": "cocody",
-   "area": "Bonoumin, Cocody",
-   "address": "Abidjan, Cocody Riviera Bonoumin avant le carrefour de la DGMP et l’IUA en venant de la riviera attoban",
-   "lat": 5.3740732,
-   "lng": -3.9748688,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722319429",
-    "+2250501413333"
-   ],
-   "whatsapp": "+2250501413333",
-   "pharmacist": "Mme Chantal Didia-Guede",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-patrimoine/"
-  },
-  "pj_28275": {
-   "name": "Pharmacie Amina T",
-   "commune": "abobo",
-   "area": "N'Dotré, Abobo",
-   "address": "Abidjan, Anyama N'dotré Kobakro",
-   "lat": 5.4526576,
-   "lng": -4.0816911,
-   "geo_source": "exact",
-   "phones": [
-    "+2250713175015",
-    "+2250767924513"
-   ],
-   "whatsapp": "+2250767924513",
-   "pharmacist": "M. Abdoulaye Seydou",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-amina-t/"
   },
   "pj_28302": {
    "name": "Pharmacie Rosée de l’Hermon",
@@ -1846,22 +1197,6 @@
    "whatsapp": "+2250501073030",
    "pharmacist": "M. Brou Rene Wilfried",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-agnitio/"
-  },
-  "pj_28512": {
-   "name": "Pharmacie arbre de vie",
-   "commune": "yopougon",
-   "area": "Ananeraie, Yopougon",
-   "address": "YOPOUGON ANANERAIE ENTRE LE CARREFOUR OASIS ET LE CARREFOUR SORBONNE DANS LE QUARTIER DERRIERE LA CLINIQUE PROMETHEE A 50 M DU TERRAIN ZENITH",
-   "lat": 5.3526084,
-   "lng": -4.0974911,
-   "geo_source": "exact",
-   "phones": [
-    "+2250707180018",
-    "+2252120809360"
-   ],
-   "whatsapp": "+2250707180018",
-   "pharmacist": "M. Anoh Dorgelesse Camille",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-arbre-de-vie/"
   },
   "pj_28603": {
    "name": "Pharmacie Plaque Anador",
@@ -1959,39 +1294,6 @@
    "pharmacist": "Mme Kissiedou Rachiel épse Kouame",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-viateur/"
   },
-  "pj_2897": {
-   "name": "Pharmacie Cité SIR",
-   "commune": "cocody",
-   "area": "Riviera Abatta, Cocody",
-   "address": "Abidjan, Cocody, Abatta vers cité SIR",
-   "lat": 5.3892499,
-   "lng": -3.9260559,
-   "geo_source": "exact",
-   "phones": [
-    "+2250584338079"
-   ],
-   "whatsapp": "+2250584338079",
-   "pharmacist": "M. Konin Bouaffon",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-cite-sir/"
-  },
-  "pj_2899": {
-   "name": "Pharmacie Jehovah Jiré SARL-U",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marcory alliodan cité Setao",
-   "lat": 5.3093238,
-   "lng": -3.9576671,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721538053",
-    "+2250101719845",
-    "+2252721265187",
-    "+2250554370818"
-   ],
-   "whatsapp": "+2250101719845",
-   "pharmacist": "Mme Adoueni Kadji Albertine",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-jehova-jire-sarl-u/"
-  },
   "pj_2900": {
    "name": "Pharmacie Djessou de Vridi III",
    "commune": "port-bouet",
@@ -2088,37 +1390,6 @@
    "pharmacist": "Mme Ouattara Adidiata Ya",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-an-nasr/"
   },
-  "pj_2980": {
-   "name": "Pharmacie du Carrefour Ancienne Gendarmerie",
-   "commune": "anyama",
-   "area": null,
-   "address": "Abidjan, Anyama, bâtiment ancienne gendarmerie entre usine unicafé et la morgue d’Anyama",
-   "lat": 5.4616819,
-   "lng": -4.0529103,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722556426"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Konan Firmin Daniel",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-carrefour-ancienne-gendarmerie/"
-  },
-  "pj_2981": {
-   "name": "Pharmacie du marché d’Anyama",
-   "commune": "anyama",
-   "area": null,
-   "address": "Anyama, Côte d'Ivoire",
-   "lat": 5.495467,
-   "lng": -4.0519765,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723558230",
-    "+2250506246365"
-   ],
-   "whatsapp": "+2250506246365",
-   "pharmacist": "Mme Dah Olga Moussokoro épse Dosso",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-marche-danyama/"
-  },
   "pj_2982": {
    "name": "Pharmacie Eliel",
    "commune": "anyama",
@@ -2134,22 +1405,6 @@
    "whatsapp": "+2250769742269",
    "pharmacist": "M.atse Assi Rodrigue",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-eliel/"
-  },
-  "pj_2983": {
-   "name": "Pharmacie du Château",
-   "commune": "anyama",
-   "area": null,
-   "address": "Abidjan, Anyama",
-   "lat": 5.4135274,
-   "lng": -3.9800498,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758172991",
-    "+2250102818749"
-   ],
-   "whatsapp": "+2250102818749",
-   "pharmacist": "M. Diakite Ibrahim",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-chateau-danyama/"
   },
   "pj_29841": {
    "name": "Pharmacie Motto",
@@ -2233,38 +1488,6 @@
    "whatsapp": "+2250596624259",
    "pharmacist": "Mme Soumahoro Mantary",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-mary-du-4e-pont-adjame/"
-  },
-  "pj_29969": {
-   "name": "Pharmacie Saint Armel du Palais de Justice Bingerville",
-   "commune": "bingerville",
-   "area": null,
-   "address": "Bingerville",
-   "lat": 5.3479379,
-   "lng": -3.8540615,
-   "geo_source": "exact",
-   "phones": [
-    "+2250565448181",
-    "+2250151318181"
-   ],
-   "whatsapp": "+2250151318181",
-   "pharmacist": "M. Armel Ziallo",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-armel-du-palais-de-justice-bingerville/"
-  },
-  "pj_2999": {
-   "name": "Pharmacie de l’Espoir (Nouvelle)",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé 220 lgts rue passant devant Edipresse et IMST face cite de l’enfance croix rouge 200 m marche Gouro derrière la maternité Thérèse Houphouët Boigny",
-   "lat": 5.3493889,
-   "lng": -4.0189267,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720390831",
-    "+2250707886575"
-   ],
-   "whatsapp": "+2250707886575",
-   "pharmacist": "Mme Savane Aminata Hassane",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-lespoir-nouvelle/"
   },
   "pj_30014": {
    "name": "Pharmacie la bénédiction",
@@ -2428,38 +1651,6 @@
    "pharmacist": "M. Akani Adueni",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-eloma-de-gonzag/"
   },
-  "pj_3026": {
-   "name": "Pharmacie Vridi-Village",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "VRIDI CANAL / ZONE DU ROND POINT TERMINUS BUS 19 / NON LOIN DE LA SIR",
-   "lat": 5.256881,
-   "lng": -3.958626,
-   "geo_source": "commune",
-   "phones": [
-    "+2252721391370",
-    "+2252721275860"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Koffi Emmanuel",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-vridi-village/"
-  },
-  "pj_3027": {
-   "name": "Pharmacie Malon",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët",
-   "lat": 5.2600892,
-   "lng": -3.9608932,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721279614",
-    "+2250768260040"
-   ],
-   "whatsapp": "+2250768260040",
-   "pharmacist": "M. Kourouma Idrissa",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-malon/"
-  },
   "pj_3028": {
    "name": "Pharmacie Phénix",
    "commune": "yopougon",
@@ -2475,24 +1666,6 @@
    "whatsapp": "+2250757492313",
    "pharmacist": "M. Yaba Thierry Michel Louma",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-phenix/"
-  },
-  "pj_3029": {
-   "name": "Pharmacie Akadjoba",
-   "commune": "yopougon",
-   "area": "SIDECI, Yopougon",
-   "address": "Pharmacie Akadjoba, O 148, Abidjan, Yopougon carrefour niangon SIDECI, non loin du palais de justice",
-   "lat": 5.3245128,
-   "lng": -4.0807856,
-   "geo_source": "exact",
-   "phones": [
-    "+2250140142145",
-    "+2250565008484",
-    "+2252724450012",
-    "+2252723516806"
-   ],
-   "whatsapp": "+2250102536390",
-   "pharmacist": "M. Agoussi Marie Germain",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-akadjoba/"
   },
   "pj_3033": {
    "name": "Pharmacie Niangon Sud",
@@ -2524,22 +1697,6 @@
    "whatsapp": "+2250102611516",
    "pharmacist": "M. Wandji Zarou Boris Clovis",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-awale/"
-  },
-  "pj_3036": {
-   "name": "Pharmacie Baïty",
-   "commune": "yopougon",
-   "area": "Toit rouge, Yopougon",
-   "address": "Abidjan, Yopougon Toit rouge près de la gendarmerie",
-   "lat": 5.3272621,
-   "lng": -4.0554827,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723517798",
-    "+2250759554033"
-   ],
-   "whatsapp": "+2250759554033",
-   "pharmacist": "Mme Sery Lou Marthe",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-baity/"
   },
   "pj_3037": {
    "name": "Pharmacie Santa Caterina",
@@ -2605,23 +1762,6 @@
    "whatsapp": "+2250504752069",
    "pharmacist": "M. Ossey Kopoin Justin",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-che-ntale/"
-  },
-  "pj_3045": {
-   "name": "Pharmacie Chenain",
-   "commune": "attecoube",
-   "area": "Attécoubé",
-   "address": "Abidjan, Attécoubé, Jérusalem / route Abobodoumé / 200 m de l’hôtel Gran-maxime",
-   "lat": 5.3196842,
-   "lng": -4.0437931,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723501378",
-    "+2250758499675",
-    "+2250160674245"
-   ],
-   "whatsapp": "+2250758499675",
-   "pharmacist": "Mme Brindou Amafou Maria",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-chenain/"
   },
   "pj_3047": {
    "name": "Pharmacie Christ Roi",
@@ -2755,38 +1895,6 @@
    "pharmacist": "Mme Kadjo Andoli Leonie Nicaise",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-santa-maria-dazito/"
   },
-  "pj_3058": {
-   "name": "Pharmacie du Jubilé",
-   "commune": "yopougon",
-   "area": "Marché Bagnon, Yopougon",
-   "address": "Abidjan, Yopougon route de Dabou face marché Bagnon",
-   "lat": 5.3389485,
-   "lng": -4.110852,
-   "geo_source": "exact",
-   "phones": [
-    "+2250707971861",
-    "+2250504816208"
-   ],
-   "whatsapp": "+2250504816208",
-   "pharmacist": "M. Lorougnon Paul Arnaud",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-jubile/"
-  },
-  "pj_3059": {
-   "name": "Pharmacie du Lavage",
-   "commune": "yopougon",
-   "area": "SICOGI, Yopougon",
-   "address": "Abidjan, Yopougon SICOGI, près du carrefour lavage",
-   "lat": 5.3406642,
-   "lng": -4.0724183,
-   "geo_source": "exact",
-   "phones": [
-    "+2250713379776",
-    "+2252723502540"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Berthe Essoi",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-lavage/"
-  },
   "pj_30594": {
    "name": "Pharmacie Panacea",
    "commune": "bingerville",
@@ -2850,56 +1958,6 @@
    "pharmacist": "Mme Taki Lydie épse Amon",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-gabriel-gare/"
   },
-  "pj_3064": {
-   "name": "Pharmacie Gnimah",
-   "commune": "yopougon",
-   "area": "Port-Bouët 2, Yopougon",
-   "address": "Abidjan, Yopougon, Port-Bouët 2 ancienne gare entre le carrefour mosquée et le carrefour Koudouss",
-   "lat": 5.3519204,
-   "lng": -4.0876108,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724561785",
-    "+2250101884886",
-    "+2250758551263"
-   ],
-   "whatsapp": "+2250101884886",
-   "pharmacist": "Mme Assoumou Nzi Danielle",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-gnimah/"
-  },
-  "pj_3067": {
-   "name": "Pharmacie Chayah terminus 40",
-   "commune": "yopougon",
-   "area": "Kouté, Yopougon",
-   "address": "Abidjan, Yopougon Kouté, terminus 40 bus Sotra aux feux tricolores",
-   "lat": 5.330396,
-   "lng": -4.0740385,
-   "geo_source": "exact",
-   "phones": [
-    "+2252523001661",
-    "+2250708821887",
-    "+2250172100626"
-   ],
-   "whatsapp": "+2250708821887",
-   "pharmacist": "M. Bedikou Bedikou Denys Auguste",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-chayah-terminus-40/"
-  },
-  "pj_30676": {
-   "name": "Pharmacie l’alliance Akouedo basket",
-   "commune": "cocody",
-   "area": "Riviera palmeraie, Cocody",
-   "address": "Abidjan, Cocody, Akouédo Palmeraie zone ATCI carrefour du nouveau camp route de Bingerville a 150 m de la voie principale",
-   "lat": 5.351252,
-   "lng": -3.940667,
-   "geo_source": "exact",
-   "phones": [
-    "+2250565249646",
-    "+2252123809692"
-   ],
-   "whatsapp": "+2250104966767",
-   "pharmacist": "Mme Toure Noellie épse Tayoro",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-lalliance-akouedo-basket/"
-  },
   "pj_3068": {
    "name": "Pharmacie la source",
    "commune": "yopougon",
@@ -2915,23 +1973,6 @@
    "whatsapp": "+2250172797964",
    "pharmacist": "M. Oba Landry Kacou Davy",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-source/"
-  },
-  "pj_3070": {
-   "name": "Pharmacie le Jourdain",
-   "commune": "yopougon",
-   "area": "Niangon Nord, Yopougon",
-   "address": "Abidjan, Yopougon Niangon nord,route de la cite verte",
-   "lat": 5.3314981,
-   "lng": -4.1081748,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721766876",
-    "+2250140926963",
-    "+2250758094637"
-   ],
-   "whatsapp": "+2250140926963",
-   "pharmacist": "Mme Diolori A. Lyliane",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-le-jourdain/"
   },
   "pj_30719": {
    "name": "Pharmacie Inaya d’Adjamé Bingerville",
@@ -2950,69 +1991,6 @@
    "pharmacist": "Mme Bobo Laure-Edwige",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-inaya-dadjame-bingerville/"
   },
-  "pj_3073": {
-   "name": "Pharmacie Les Béatitudes",
-   "commune": "yopougon",
-   "area": "Nouveau quartier, Yopougon",
-   "address": "Abidjan, Yopougon Nouveau quartier, 1er arrêt bus n° 37, face station sape et église Winner’s Chapel, non loin de l’espace liberté FPI",
-   "lat": 5.3405322,
-   "lng": -4.058804,
-   "geo_source": "exact",
-   "phones": [
-    "+2250102763660"
-   ],
-   "whatsapp": "+2250102763660",
-   "pharmacist": "Mme Kouassi Laure Dominique",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-les-beatitudes/"
-  },
-  "pj_3075": {
-   "name": "Pharmacie Les Elysées",
-   "commune": "yopougon",
-   "area": "Maroc, Yopougon",
-   "address": "Abidjan, Yopougon  Maroc, cité Les Elysées, en venant de la COOPEC Ananeraie et CDCI carrefour JEC promo, à droite",
-   "lat": 5.3437443,
-   "lng": -4.0964314,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723468485",
-    "+2250101351148"
-   ],
-   "whatsapp": "+2250101351148",
-   "pharmacist": "Mme Morigbe Silue",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-les-elysees/"
-  },
-  "pj_3076": {
-   "name": "Pharmacie Les Oliviers",
-   "commune": "yopougon",
-   "area": "Wassakara, Yopougon",
-   "address": "Abidjan, Yopougon Wassakara, 1er pont face station Shell de l’institut des aveugles, entre agence green et discount",
-   "lat": 5.3532194,
-   "lng": -4.0640436,
-   "geo_source": "exact",
-   "phones": [
-    "+2252723450962",
-    "+2250757492300"
-   ],
-   "whatsapp": "+2250757492300",
-   "pharmacist": "M. Mangoua Jose",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-les-oliviers/"
-  },
-  "pj_30762": {
-   "name": "Pharmacie Anani",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët, Anani, après le marché en allant vers le quartier Petit Paris section de Treichville",
-   "lat": 5.2571235,
-   "lng": -3.9621504,
-   "geo_source": "exact",
-   "phones": [
-    "+2250778543466",
-    "+2250101392389"
-   ],
-   "whatsapp": "+2250101392389",
-   "pharmacist": "M.pierre Marie Marc Ballet",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-anani/"
-  },
   "pj_30774": {
    "name": "Pharmacie Lothe",
    "commune": "cocody",
@@ -3028,22 +2006,6 @@
    "whatsapp": "+2250710420688",
    "pharmacist": "M. Kouassi Konan Raphael",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-lothe/"
-  },
-  "pj_30775": {
-   "name": "Pharmacie Malan Anglade",
-   "commune": "cocody",
-   "area": "Angré, Cocody",
-   "address": "Abidjan, Cocody Angré Djorogobité tranche 1, dans les environs du CHU d’Angré",
-   "lat": 5.3992012,
-   "lng": -3.9533607,
-   "geo_source": "exact",
-   "phones": [
-    "+2250702439858",
-    "+2252722563716"
-   ],
-   "whatsapp": "+2250702439858",
-   "pharmacist": "Pr Malan Anglade",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-malan-anglade/"
   },
   "pj_3080": {
    "name": "Pharmacie route de Dabou",
@@ -3157,21 +2119,6 @@
    "pharmacist": "M. Aka Ndouba Herve",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-gloria/"
   },
-  "pj_3098": {
-   "name": "Pharmacie Siporex",
-   "commune": "yopougon",
-   "area": "Siporex, Yopougon",
-   "address": "Abidjan, Yopougon Siporex, près de la gare Yopougon ancienne route",
-   "lat": 5.3556196,
-   "lng": -4.0744119,
-   "geo_source": "exact",
-   "phones": [
-    "+2250757492297"
-   ],
-   "whatsapp": "+2250757492297",
-   "pharmacist": "Mme Amangoua Tano Adjo",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-siporex/"
-  },
   "pj_3103": {
    "name": "Pharmacie St Raphael",
    "commune": "yopougon",
@@ -3219,55 +2166,6 @@
    "whatsapp": "+2250101035959",
    "pharmacist": "Mme Kone Aminata épse Camara",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-maison-blanche/"
-  },
-  "pj_3125": {
-   "name": "Pharmacie Shalom",
-   "commune": "yopougon",
-   "area": "Sogefiha, Yopougon",
-   "address": "Abidjan, Yopougon Sogefiha pont vagabond non loin du terminus du bus 47",
-   "lat": 5.3394543,
-   "lng": -4.0797335,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758597950"
-   ],
-   "whatsapp": "+2250758597950",
-   "pharmacist": "M. Biny Claude William",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-shalom/"
-  },
-  "pj_3127": {
-   "name": "Pharmacie Théodora",
-   "commune": "yopougon",
-   "area": "Niangon Sud, Yopougon",
-   "address": "Abidjan, Yopougon Niangon Sud, carrefour a droite",
-   "lat": 5.3187185,
-   "lng": -4.0948054,
-   "geo_source": "exact",
-   "phones": [
-    "+2250101415327",
-    "+2250787525341"
-   ],
-   "whatsapp": "+2250787525341",
-   "pharmacist": "M. Williams Ahoussi",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-theodora/"
-  },
-  "pj_3130": {
-   "name": "Pharmacie Atlantique",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët Sogefiha, près du marche de nuit",
-   "lat": 5.2547817,
-   "lng": -3.9640588,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721279500",
-    "+2252521011780",
-    "+2250712150018",
-    "+2250719269487"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Ouattara Kanigui Hyacinthe",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-atlantique/"
   },
   "pj_3131": {
    "name": "Pharmacie de l’océan",
@@ -3348,22 +2246,6 @@
    "pharmacist": "Mme Angofi Marie-Ange",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-phare/"
   },
-  "pj_3143": {
-   "name": "Pharmacie de l’entente",
-   "commune": "treichville",
-   "area": null,
-   "address": "ANGLE AVENUE 21 RUE 44",
-   "lat": 5.30453,
-   "lng": -4.01021,
-   "geo_source": "commune",
-   "phones": [
-    "+2252721252695",
-    "+2250797606037"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Arkurst Bernadette",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-lentente/"
-  },
   "pj_3145": {
    "name": "Pharmacie des 3 Mosquées",
    "commune": "treichville",
@@ -3393,21 +2275,6 @@
    "whatsapp": null,
    "pharmacist": "M. Saraka K . Adolphe",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-brasseurs/"
-  },
-  "pj_3147": {
-   "name": "Pharmacie des quais",
-   "commune": "treichville",
-   "area": null,
-   "address": "TREICHVILLE ZONE PORTUAIRE / GRAND MOULIN",
-   "lat": 5.3062543,
-   "lng": -4.0215165,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721240494"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Bosse Kehin Dominique",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-quais/"
   },
   "pj_3148": {
    "name": "Pharmacie du Levant",
@@ -3441,39 +2308,6 @@
    "pharmacist": "M. Koffi Akpolet Christian",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-grace/"
   },
-  "pj_3164": {
-   "name": "Pharmacie la vie Zoe",
-   "commune": "treichville",
-   "area": null,
-   "address": "AVENUE 2 BARREE",
-   "lat": 5.3108125,
-   "lng": -4.0100625,
-   "geo_source": "exact",
-   "phones": [
-    "+2250748010423"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Brika Paule",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-vie-zoe/"
-  },
-  "pj_3168": {
-   "name": "Pharmacie Ste Adèle",
-   "commune": "yopougon",
-   "area": null,
-   "address": "Abidjan, Treichville, façade arrière du marché de Belleville, côté friperie non loin du supermarché Bon prix – pont voltaire.",
-   "lat": 5.3039488,
-   "lng": -3.9961224,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758845125",
-    "+2250544712131",
-    "+2250101026768",
-    "+2252721254700"
-   ],
-   "whatsapp": "+2250584044446",
-   "pharmacist": "M. Yayo Sagou Patrick Olivier",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ste-adele/"
-  },
   "pj_3169": {
    "name": "Pharmacie Ste Jeanne",
    "commune": "treichville",
@@ -3506,22 +2340,6 @@
    "pharmacist": "Mme Kone Aminata",
    "source_url": "https://pagesjaunes.ci/listing/nouvelle-pharmacie-des-banques/"
   },
-  "pj_3180": {
-   "name": "Grande pharmacie du Commerce SARL",
-   "commune": "plateau",
-   "area": null,
-   "address": "IMMEUBLE L'EBRIEN/ 24 AV. GENERAL DE GAULLE",
-   "lat": 5.3176557,
-   "lng": -4.0144485,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720223131",
-    "+2252720321212"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mlle Mangoua Annick",
-   "source_url": "https://pagesjaunes.ci/listing/grande-pharmacie-du-commerce/"
-  },
   "pj_3187": {
    "name": "Pharmacie le Trefle",
    "commune": "plateau",
@@ -3553,21 +2371,6 @@
    "pharmacist": "Mme Abong Ehounoud",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-l-i-n-j-s/"
   },
-  "pj_3200": {
-   "name": "Pharmacie de la Galerie",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marcory, bd. Giscard d'Estaing angle rue Thomas Edison (Super Hayat)",
-   "lat": 5.2976144,
-   "lng": -3.9861868,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721352473"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Kacou Aime Arsene",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-la-galerie/"
-  },
   "pj_3203": {
    "name": "Pharmacie de la Zone 3",
    "commune": "marcory",
@@ -3598,21 +2401,6 @@
    "whatsapp": null,
    "pharmacist": "M. Kouadio Anne Faustin",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-bd-giscard-destaing/"
-  },
-  "pj_3207": {
-   "name": "Pharmacie du gd marché de Marcory",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marché de Marcory, Boulevard du Cameroun",
-   "lat": 5.3000067,
-   "lng": -3.9745646,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721569096"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Gouepo Evariste",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-gd-marche-de-marcory/"
   },
   "pj_3210": {
    "name": "Pharmacie Lily Marie",
@@ -3679,21 +2467,6 @@
    "pharmacist": "M. Kabran Affi Herve",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-massarana/"
   },
-  "pj_3217": {
-   "name": "Pharmacie Notre Dame d’Afrique",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marcory, 37 bd de Marseille, face collège notre dame d'Afrique",
-   "lat": 5.273189,
-   "lng": -3.9759522,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721252526"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Amari Nicaise",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-notre-dame-dafrique/"
-  },
   "pj_3219": {
    "name": "Pharmacie Perusia",
    "commune": "marcory",
@@ -3710,21 +2483,6 @@
    "whatsapp": "+2250101052686",
    "pharmacist": "Mme Dibi Irene",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-perusia/"
-  },
-  "pj_3223": {
-   "name": "Pharmacie Ste Thérèse",
-   "commune": "marcory",
-   "area": null,
-   "address": "Abidjan, Marcory, Avenue de la TSF",
-   "lat": 5.3038051,
-   "lng": -3.9877179,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721267710"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Ayepa Georges",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ste-therese/"
   },
   "pj_3226": {
    "name": "Pharmacie Roma d’Anoumabo",
@@ -3772,21 +2530,6 @@
    "pharmacist": "M. Keita Jean M.",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-koumassi-soumah/"
   },
-  "pj_3235": {
-   "name": "Pharmacie de Sopim",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi Sopim",
-   "lat": 5.3022716,
-   "lng": -3.9496706,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721366932"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. N'gossan Ehouman. David",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-sopim/"
-  },
   "pj_3236": {
    "name": "Pharmacie des sables",
    "commune": "koumassi",
@@ -3819,21 +2562,6 @@
    "pharmacist": "Mme N'dri Koffi Valerie",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-bd-du-gabon/"
   },
-  "pj_3238": {
-   "name": "Pharmacie du canal",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi remblais entre le gd carrefour Gabi (feu tricolore) et carrefour millenium 80 m du maquis « le tapis rouge » ou a droite du groupe scolaire la rochelle en provenance de la station mobil",
-   "lat": 5.3005479,
-   "lng": -3.9686485,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721362748"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Oulai S. Urbain",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-canal/"
-  },
   "pj_3239": {
    "name": "Pharmacie du marais",
    "commune": "koumassi",
@@ -3848,21 +2576,6 @@
    "whatsapp": null,
    "pharmacist": "M. Kouassi Michel Seraphin",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-marais/"
-  },
-  "pj_3244": {
-   "name": "Grande pharmacie Iroko",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi remblais, ligne bus 32 près école BAD 5",
-   "lat": 5.2944606,
-   "lng": -3.96411,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721564353"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Allah Kouadio Andre",
-   "source_url": "https://pagesjaunes.ci/listing/grande-pharmacie-iroko/"
   },
   "pj_3245": {
    "name": "Pharmacie Kahira",
@@ -3911,22 +2624,6 @@
    "pharmacist": "M. Gbane Aliadji Daouda",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-quartier-divo/"
   },
-  "pj_3249": {
-   "name": "Pharmacie Saint Albert",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi gd marché, face église Méthodiste cité des grâces",
-   "lat": 5.2921434,
-   "lng": -3.957594,
-   "geo_source": "exact",
-   "phones": [
-    "+2250101444365",
-    "+2252721287604"
-   ],
-   "whatsapp": "+2250101444365",
-   "pharmacist": "M. Assavo N'da N'zian",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-albert/"
-  },
   "pj_3251": {
    "name": "Pharmacie Saint Louis",
    "commune": "koumassi",
@@ -3941,21 +2638,6 @@
    "whatsapp": null,
    "pharmacist": "Mme Vabre Tanoh",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-louis/"
-  },
-  "pj_3256": {
-   "name": "Pharmacie Sainte foi",
-   "commune": "koumassi",
-   "area": null,
-   "address": "Abidjan, Koumassi terminus bus 05, face lycée municipal",
-   "lat": 5.3129673,
-   "lng": -3.9441981,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721561740"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Soumahoro Amara",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-foi/"
   },
   "pj_3259": {
    "name": "Pharmacie Ehile",
@@ -3988,21 +2670,6 @@
    "pharmacist": "Mme Liliane Akre",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-akre-albert-assamoi/"
   },
-  "pj_3263": {
-   "name": "Pharmacie carrefour santé",
-   "commune": "bingerville",
-   "area": null,
-   "address": "Bingerville, Akouai Santai face station Corlay au carrefour du lycée des jeunes filles mamie Faitai",
-   "lat": 5.3615904,
-   "lng": -3.894258,
-   "geo_source": "exact",
-   "phones": [
-    "+2250759593017"
-   ],
-   "whatsapp": "+2250759593017",
-   "pharmacist": "Mme N'dri Angele épse Kouassi",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-carrefour-sante/"
-  },
   "pj_3264": {
    "name": "Pharmacie du marché",
    "commune": "bingerville",
@@ -4018,22 +2685,6 @@
    "whatsapp": "+2250504001526",
    "pharmacist": "M. Konan Kouame",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-marche/"
-  },
-  "pj_3267": {
-   "name": "Pharmacie Adjamé Santé (Nvlle)",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé, Bd Nangui Abrogoua entre la maire et l’institut de santé publique (INSP)",
-   "lat": 5.3408457,
-   "lng": -4.0264327,
-   "geo_source": "exact",
-   "phones": [
-    "+2252520001126",
-    "+2250758094701"
-   ],
-   "whatsapp": "+2250758094701",
-   "pharmacist": "Mme Diop Diane",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-adjame-sante-nvlle/"
   },
   "pj_3268": {
    "name": "Pharmacie Nissi (Nvlle)",
@@ -4099,22 +2750,6 @@
    "pharmacist": "Mme Coffi Goudou Raymonde",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-appaul/"
   },
-  "pj_3276": {
-   "name": "Pharmacie des Arums",
-   "commune": "cocody",
-   "area": "8ème tranche, Cocody",
-   "address": "Abidjan, Cocody, 2 plateaux 8ème tranche, carrefour BCEAO sur la grande voie menant a la CNPS",
-   "lat": 5.3955833,
-   "lng": -3.977085,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722506640",
-    "+2250758171619"
-   ],
-   "whatsapp": "+2250758171619",
-   "pharmacist": "Mme Aime Dimbour Marie A.",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-arums/"
-  },
   "pj_3277": {
    "name": "Pharmacie Aurore",
    "commune": "cocody",
@@ -4160,23 +2795,6 @@
    "whatsapp": "+2250173111010",
    "pharmacist": "Mme Coulibaly Fatoumata",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-bel-horizon/"
-  },
-  "pj_3282": {
-   "name": "Pharmacie Bon Pasteur",
-   "commune": "cocody",
-   "area": "Riviera 3-4-5, Cocody",
-   "address": "Abidjan, Cocody, Riviera 3, carrefour lycée français face église bon pasteur près du collège l’Ardoise",
-   "lat": 5.3509928,
-   "lng": -3.9551901,
-   "geo_source": "exact",
-   "phones": [
-    "+2250758094675",
-    "+2252722470405",
-    "+2252722470391"
-   ],
-   "whatsapp": "+2250758094675",
-   "pharmacist": "Mme Akobe Nanou Catherine",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-bon-pasteur/"
   },
   "pj_3283": {
    "name": "Pharmacie Bonoumin",
@@ -4387,21 +3005,6 @@
    "pharmacist": "Mme Yipo Yolande",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-les-rosiers/"
   },
-  "pj_3322": {
-   "name": "Pharmacie des Tulipes",
-   "commune": "cocody",
-   "area": "Aghien, Cocody",
-   "address": "Abidjan, Cocody, 2 plateaux bd Latrille, espace santa maria / face mosquée d’Aghien",
-   "lat": 5.3828755,
-   "lng": -3.9931998,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722425017"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Dizo Dorothee-Johana épse Coulibaly",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-tulipes/"
-  },
   "pj_3323": {
    "name": "Pharmacie Livie",
    "commune": "cocody",
@@ -4419,40 +3022,6 @@
    "pharmacist": "Mme. Bouabre E. Annick",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-livie/"
   },
-  "pj_3324": {
-   "name": "Pharmacie Luminance K",
-   "commune": "cocody",
-   "area": "Angré, Cocody",
-   "address": "Abidjan, Cocody, Angré Djibi groupement 4000 Batim-ci 300 m de la mosquée d’angré et du centre de santé",
-   "lat": 5.4076136,
-   "lng": -3.9837731,
-   "geo_source": "exact",
-   "phones": [
-    "+2250788061741",
-    "+2250545954539",
-    "+2252722504926"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Konan Niamien Yvette",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-luminance-k/"
-  },
-  "pj_3325": {
-   "name": "Pharmacie Marie Esther",
-   "commune": "cocody",
-   "area": "Riviera palmeraie, Cocody",
-   "address": "RIVIERA PALMERAIE / ROSIERS PROGRAMME 4 / ROUTE DU LYCEE SAINT VIATEUR",
-   "lat": 5.3762143,
-   "lng": -3.9607181,
-   "geo_source": "exact",
-   "phones": [
-    "+2250778999259",
-    "+2250779775771",
-    "+2252722495323"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Yao Koua Duhamel",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-marie-esther/"
-  },
   "pj_3326": {
    "name": "Pharmacie Marthe Robin",
    "commune": "cocody",
@@ -4468,37 +3037,6 @@
    "whatsapp": "+2250758171614",
    "pharmacist": "M. Assouakon J. Claude",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-marthe-robin/"
-  },
-  "pj_3327": {
-   "name": "Pharmacie Mermoz",
-   "commune": "cocody",
-   "area": null,
-   "address": "AVENUE JEAN MERMOZ / A L'ENTREE DE LA CITE SOGEFIHA",
-   "lat": 5.3398683,
-   "lng": -4.002047,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722487426"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Coulibaly Momo",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-mermoz/"
-  },
-  "pj_3328": {
-   "name": "Pharmacie Mont Carmel",
-   "commune": "cocody",
-   "area": "Riviera les rosiers, Cocody",
-   "address": "Abidjan, Cocody, Riviera les rosiers, 5eme programme a proximité de l’hôtel bellecote",
-   "lat": 5.3856915,
-   "lng": -3.9690126,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722500758",
-    "+2250103424283"
-   ],
-   "whatsapp": "+2250103424283",
-   "pharmacist": "Mme Assamoi Aya Jacqueline",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-mont-carmel/"
   },
   "pj_3330": {
    "name": "Pharmacie Noémie S.A.R.L",
@@ -4532,24 +3070,6 @@
    "pharmacist": "M. Kangah Felix",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-riviera-3/"
   },
-  "pj_3335": {
-   "name": "Pharmacie Rue Ministre",
-   "commune": "cocody",
-   "area": "Riviera palmeraie, Cocody",
-   "address": "Abidjan, Cocody Riviera palmeraie / rue dite rue ministre, au carrefour Agitel",
-   "lat": 5.3652633,
-   "lng": -3.9579337,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722595667",
-    "+2250769165615",
-    "+2250504584456",
-    "+2252722495177"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Kouman-Yeo Lea Grace",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-rue-ministre/"
-  },
   "pj_3337": {
    "name": "Pharmacie Saint Ange",
    "commune": "cocody",
@@ -4582,23 +3102,6 @@
    "whatsapp": "+2250778995251",
    "pharmacist": "Mme Adouko Aka Marie",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-bernard/"
-  },
-  "pj_3340": {
-   "name": "Pharmacie Saints Come et Damien",
-   "commune": "cocody",
-   "area": "Bonoumin, Cocody",
-   "address": "Abidjan, Cocody, Riviera Bonoumin opération laurier 6",
-   "lat": 5.3732898,
-   "lng": -3.9847438,
-   "geo_source": "exact",
-   "phones": [
-    "+2250779445467",
-    "+2250758094756",
-    "+2252722492249"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme. Konan Akissi J.",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saints-come-et-damien/"
   },
   "pj_3348": {
    "name": "Pharmacie Saint Sylvestre",
@@ -4647,37 +3150,6 @@
    "whatsapp": "+2250703938397",
    "pharmacist": "Mme Brou Caroline Vanessa",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-cecile/"
-  },
-  "pj_3352": {
-   "name": "Pharmacie Sainte Harmony",
-   "commune": "cocody",
-   "area": "Angré, Cocody",
-   "address": "Abidjan, Cocody, Angré Djibi / voie principale / 400m après terminus bus 82 – 81 / près du super marché Discount",
-   "lat": 5.4030875,
-   "lng": -3.9835728,
-   "geo_source": "exact",
-   "phones": [
-    "+2252722523997"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Kouassi N. Beatrice",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-harmony/"
-  },
-  "pj_3356": {
-   "name": "Pharmacie Saint Christophe",
-   "commune": "cocody",
-   "area": "Angré, Cocody",
-   "address": "Abidjan, Cocody, Angré bd latrille / star 5 carrefour petro ivoire route d’abobo",
-   "lat": 5.4046916,
-   "lng": -3.9937239,
-   "geo_source": "exact",
-   "phones": [
-    "+2250702934259",
-    "+2250153335002"
-   ],
-   "whatsapp": "+2250153335002",
-   "pharmacist": "Mme Kadjo A. Angele",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-christophe/"
   },
   "pj_3359": {
    "name": "Pharmacie Adjamé Bracodi",
@@ -4743,21 +3215,6 @@
    "pharmacist": "Mme Kehiri Lydie",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-williamsville/"
   },
-  "pj_3366": {
-   "name": "Pharmacie des Gares",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé, Bd Nangui Abrogoua, entre la RAN et CI-TELECOM",
-   "lat": 5.3556644,
-   "lng": -4.0271112,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720372624"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Kire Kouadio Noel",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-gares/"
-  },
   "pj_3368": {
    "name": "Pharmacie du château d’eau",
    "commune": "adjame",
@@ -4772,22 +3229,6 @@
    "whatsapp": null,
    "pharmacist": "M. Sylla Baba",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-chateau-deau/"
-  },
-  "pj_3369": {
-   "name": "Pharmacie du forum",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé Forum",
-   "lat": 5.3448639,
-   "lng": -4.02644,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720381364",
-    "+2252720381386"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M.boguifo Charles",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-forum/"
   },
   "pj_3371": {
    "name": "Pharmacie fraternité",
@@ -4806,22 +3247,6 @@
    "whatsapp": "+2250142900020",
    "pharmacist": "M. Bosse Kevin",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-fraternite/"
-  },
-  "pj_3372": {
-   "name": "Pharmacie Kana",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé, Habitat extension près du petit marché",
-   "lat": 5.3575712,
-   "lng": -4.0221736,
-   "geo_source": "exact",
-   "phones": [
-    "+2250506239096",
-    "+2250757146309"
-   ],
-   "whatsapp": "+2250757146309",
-   "pharmacist": "Mme Anzouan Kacou épse Djedji",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-kana/"
   },
   "pj_3373": {
    "name": "Pharmacie Koro",
@@ -4867,21 +3292,6 @@
    "whatsapp": null,
    "pharmacist": "M. Lambin Christian",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-quartier-ebrie/"
-  },
-  "pj_3377": {
-   "name": "Pharmacie santé plus de Williamsville",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé Williamsville, vers Macaci, face boulangerie BMW",
-   "lat": 5.3716771,
-   "lng": -4.0267223,
-   "geo_source": "exact",
-   "phones": [
-    "+2250100014636"
-   ],
-   "whatsapp": "+2250704982744",
-   "pharmacist": "M. Aka Jean Patrice",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sante-plus-de-williamsville/"
   },
   "pj_3381": {
    "name": "Pharmacie St Emmanuel",
@@ -4947,22 +3357,6 @@
    "pharmacist": "M. Akre Mobio Christophe",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-agoua/"
   },
-  "pj_3385": {
-   "name": "Pharmacie du rond point",
-   "commune": "attecoube",
-   "area": "Attécoubé",
-   "address": "Abidjan, Attecoubé terminus 04, quartier Ebrié (Bidjanté)",
-   "lat": 5.3435335,
-   "lng": -4.0346266,
-   "geo_source": "exact",
-   "phones": [
-    "+2252521015947",
-    "+2250707324376"
-   ],
-   "whatsapp": "+2250707324376",
-   "pharmacist": "M. N'guessan Jean- Pierre",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-rond-point/"
-  },
   "pj_3387": {
    "name": "Pharmacie Montana",
    "commune": "attecoube",
@@ -4977,21 +3371,6 @@
    "whatsapp": "+2250707365730",
    "pharmacist": "Mme Andoble Yao Brigitte",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-montana/"
-  },
-  "pj_3388": {
-   "name": "Pharmacie Sebroko",
-   "commune": "attecoube",
-   "area": "Attécoubé",
-   "address": "PRES DU GRAND MARCHE D’ATTECOUBE",
-   "lat": 5.3481717,
-   "lng": -4.034076,
-   "geo_source": "commune",
-   "phones": [
-    "+2252720376748"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Gbocho Sosthene Edgar",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sebroko/"
   },
   "pj_3389": {
    "name": "Pharmacie Olympique",
@@ -5009,22 +3388,6 @@
    "pharmacist": "M. Coulibaly Kafana Daniel",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-olympique/"
   },
-  "pj_3391": {
-   "name": "Pharmacie Amina",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo Avocatier, près maternité Henriette Konan Bédié près du marché Avocatier",
-   "lat": 5.4399212,
-   "lng": -4.0227322,
-   "geo_source": "exact",
-   "phones": [
-    "+2250707903682",
-    "+2250757489447"
-   ],
-   "whatsapp": "+2250757489447",
-   "pharmacist": "M. Koissy Kpein Serge",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-amina/"
-  },
   "pj_3392": {
    "name": "Pharmacie Avocatier Marché",
    "commune": "abobo",
@@ -5041,37 +3404,6 @@
    "pharmacist": "M. Diop Kouame Juste",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-avocatier-marche/"
   },
-  "pj_3393": {
-   "name": "Pharmacie Azur",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo route du zoo plateau Dokui azur, carrefour policier",
-   "lat": 5.3994764,
-   "lng": -4.0063673,
-   "geo_source": "exact",
-   "phones": [
-    "+2250759851059",
-    "+2250140275002"
-   ],
-   "whatsapp": "+2250140275002",
-   "pharmacist": "M. Chintoh Armstrong",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-azur/"
-  },
-  "pj_3396": {
-   "name": "Pharmacie Carrefour Diallo",
-   "commune": "abobo",
-   "area": "Pk 18 Agoueto, Abobo",
-   "address": "Abidjan, Abobo pk 18, N'dotré « derrière pont » au carrefour Diallo",
-   "lat": 5.4409284,
-   "lng": -4.0597748,
-   "geo_source": "exact",
-   "phones": [
-    "+2250757048648"
-   ],
-   "whatsapp": "+2250757048648",
-   "pharmacist": "Mme Djiro Gafaranga Clementine",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-carrefour-diallo/"
-  },
   "pj_3398": {
    "name": "Pharmacie de la Plaque 2",
    "commune": "abobo",
@@ -5087,23 +3419,6 @@
    "whatsapp": null,
    "pharmacist": "Mme Sanoh Coulibaly Berthe",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-la-plaque-2/"
-  },
-  "pj_3399": {
-   "name": "Pharmacie Divine Esperance",
-   "commune": "abobo",
-   "area": "Sagbé, Abobo",
-   "address": "Abidjan, Abobo, Sagbé entre la paroisse St Joseph époux et le commissariat du 21ème arrondt",
-   "lat": 5.424369,
-   "lng": -4.0240904,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724397892",
-    "+2250708694323",
-    "+2250102039090"
-   ],
-   "whatsapp": "+2250708694323",
-   "pharmacist": "Mme Apata Boglo Pelagie",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-divine-esperance/"
   },
   "pj_3403": {
    "name": "Pharmacie Irys",
@@ -5250,21 +3565,6 @@
    "pharmacist": "Mme Koffi Affouo Dominique-Elisabeth",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-alexandre/"
   },
-  "pj_3417": {
-   "name": "Pharmacie Saint Francois Xavier",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo Sogefiha, 300 m du 15ème arrondissement",
-   "lat": 5.4327828,
-   "lng": -4.014833,
-   "geo_source": "exact",
-   "phones": [
-    "+2250576516564"
-   ],
-   "whatsapp": "+2250576516564",
-   "pharmacist": "M. Yapi Honore",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-francois-xavier/"
-  },
   "pj_3422": {
    "name": "Nouvelle Pharmacie Abobo Belleville",
    "commune": "abobo",
@@ -5281,22 +3581,6 @@
    "pharmacist": "M. Beugre Guy Claver",
    "source_url": "https://pagesjaunes.ci/listing/nouvelle-pharmacie-abobo-belleville/"
   },
-  "pj_3423": {
-   "name": "Pharmacie Abobo Clouetcha",
-   "commune": "abobo",
-   "area": "Kennedy, Abobo",
-   "address": "Abidjan, Abobo Kennedy quartier Clouetcha, carrefour ancienne boulangerie non loin du marché",
-   "lat": 5.4234154,
-   "lng": -4.0029117,
-   "geo_source": "exact",
-   "phones": [
-    "+2250757485389",
-    "+2250757123313"
-   ],
-   "whatsapp": "+2250757123313",
-   "pharmacist": "M. Tea Bouchou Gerard",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-abobo-clouetcha/"
-  },
   "pj_3424": {
    "name": "Pharmacie Saint-Michel",
    "commune": "adjame",
@@ -5311,22 +3595,6 @@
    "whatsapp": null,
    "pharmacist": "Mme Sibally Assamoi",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-michel/"
-  },
-  "pj_3425": {
-   "name": "Pharmacie Saint Uriel",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé, carrefour de la résidence paillet extension (a l’entrée) route du zoo-Williamsville",
-   "lat": 5.3718959,
-   "lng": -4.0122687,
-   "geo_source": "exact",
-   "phones": [
-    "+2250748831066",
-    "+2250102297272"
-   ],
-   "whatsapp": "+2250102297272",
-   "pharmacist": "Mme Affro Akpah J.",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-uriel/"
   },
   "pj_3426": {
    "name": "Pharmacie Sarah",
@@ -5374,24 +3642,6 @@
    "whatsapp": "+2250708024786",
    "pharmacist": "M. Bruno Basile",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-sante-pour-tous/"
-  },
-  "pj_3432": {
-   "name": "Pharmacie route de Bassam",
-   "commune": "port-bouet",
-   "area": "Port-Bouët",
-   "address": "Abidjan, Port-Bouët, Jean Folly, sis au sein du nouveau marche entre la rue du marche et la rue Mobibois, voie express Abidjan Grand-Bassam",
-   "lat": 5.24177,
-   "lng": -3.9102893,
-   "geo_source": "exact",
-   "phones": [
-    "+2252520002663",
-    "+2250709618961",
-    "+2250102036599",
-    "+2250757849346"
-   ],
-   "whatsapp": "+2250709618961",
-   "pharmacist": "M. Yeo Ali",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-route-de-bassam/"
   },
   "pj_3433": {
    "name": "Pharmacie St Louis de Gonzag",
@@ -5459,22 +3709,6 @@
    "pharmacist": "M. N'douffou Joel Don",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-me/"
   },
-  "pj_3440": {
-   "name": "Pharmacie principale d’Aboboté",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo, petit marché d’Aboboté, près de la gare des taxis wôrô wôrô",
-   "lat": 5.4107694,
-   "lng": -4.0010051,
-   "geo_source": "exact",
-   "phones": [
-    "+2250709846891",
-    "+2250102370615"
-   ],
-   "whatsapp": "+2250102370615",
-   "pharmacist": "Mme. Kouame Linda épse Ouraga",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-principale-dabobo-te/"
-  },
   "pj_3441": {
    "name": "Pharmacie Notre dame de Fatima",
    "commune": "abobo",
@@ -5508,22 +3742,6 @@
    "pharmacist": "Mme Coulibaly Traore Matene",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-matene/"
   },
-  "pj_3443": {
-   "name": "Pharmacie Abobo Santé",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo, en face de l’hôpital général d’Abobo sud, à coté du grand marché",
-   "lat": 5.4237677,
-   "lng": -4.0153907,
-   "geo_source": "exact",
-   "phones": [
-    "+2250749218312",
-    "+2252724391384"
-   ],
-   "whatsapp": "+2250749218312",
-   "pharmacist": "M. Homawoo Kouame Charles",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-abobo-sante/"
-  },
   "pj_3444": {
    "name": "Pharmacie du Monastère",
    "commune": "abobo",
@@ -5540,21 +3758,6 @@
    "pharmacist": "M. Kouame Christophe",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-monastere/"
   },
-  "pj_3445": {
-   "name": "Pharmacie des 4 étages",
-   "commune": "abobo",
-   "area": "Sogefiha, Abobo",
-   "address": "Abidjan, Abobo Sogefiha, en face des 4 étages et a 100 m de l’hôpital général d'Abobo nord",
-   "lat": 5.438851,
-   "lng": -4.0090291,
-   "geo_source": "exact",
-   "phones": [
-    "+2252724390662"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Traore Boni Desiree",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-4-etages/"
-  },
   "pj_3446": {
    "name": "Pharmacie d’Aboboté",
    "commune": "abobo",
@@ -5570,37 +3773,6 @@
    "whatsapp": "+2250757489468",
    "pharmacist": "M. Ake Amafin Nicodeme",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-abobote/"
-  },
-  "pj_3447": {
-   "name": "Pharmacie la providence",
-   "commune": "abobo",
-   "area": "Anador, Abobo",
-   "address": "Abidjan, Abobo Anandor, 1er arrêt Sotra, début autoroute Anyama",
-   "lat": 5.4139807,
-   "lng": -4.0157916,
-   "geo_source": "exact",
-   "phones": [
-    "+2250709862638",
-    "+2250707523527"
-   ],
-   "whatsapp": "+2250707523527",
-   "pharmacist": "Mme Doh Jocelyne",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-providence/"
-  },
-  "pj_3449": {
-   "name": "Pharmacie des 220 logements",
-   "commune": "adjame",
-   "area": "Adjamé",
-   "address": "Abidjan, Adjamé 220 Logements, avenue Général De Gaulle, face station Texaco",
-   "lat": 5.3542017,
-   "lng": -4.0182022,
-   "geo_source": "exact",
-   "phones": [
-    "+2252720375826"
-   ],
-   "whatsapp": null,
-   "pharmacist": "Mme Kone Safiatou épse Agnini Bile",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-220-logements/"
   },
   "pj_3450": {
    "name": "Pharmacie du château d’eau d’Angré",
@@ -5694,23 +3866,6 @@
    "whatsapp": null,
    "pharmacist": "Mme Konate Niagna",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-saint-georges-dakouedo/"
-  },
-  "pj_8671": {
-   "name": "Pharmacie du Centre",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo Avocatier, voie express Anyama près de l’hôtel du centre et de l’église Universelle du royaume de Dieu",
-   "lat": 5.4339357,
-   "lng": -4.0267038,
-   "geo_source": "exact",
-   "phones": [
-    "+2250747859009",
-    "+2250140275476",
-    "+2250585026152"
-   ],
-   "whatsapp": "+2250140275476",
-   "pharmacist": "M. Ouattara Yacouba Marius",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-centre-abobo/"
   },
   "pj_8674": {
    "name": "Pharmacie carrefour pompier",
@@ -5809,22 +3964,6 @@
    "pharmacist": "Mme Kamelia Ballo Sarah",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-kaemilla/"
   },
-  "pj_9245": {
-   "name": "Pharmacie de Brofodoumé",
-   "commune": "brofodoume",
-   "area": "Brofodoumé",
-   "address": "Pharmacie De Brofodoumé, Brofodoumé, Côte d'Ivoire",
-   "lat": 5.5140988,
-   "lng": -3.9318662,
-   "geo_source": "exact",
-   "phones": [
-    "+2250544907348",
-    "+2250142623272"
-   ],
-   "whatsapp": "+2250142623272",
-   "pharmacist": "M. N'dja Krogoli Serge Didier",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-brofodoume/"
-  },
   "pj_9246": {
    "name": "Pharmacie des générations de Montézo",
    "commune": "montezo",
@@ -5841,21 +3980,6 @@
    "pharmacist": "M. Boni Alex",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-de-montezo/"
   },
-  "pj_9270": {
-   "name": "Pharmacie Ste Dorothée",
-   "commune": "cocody",
-   "area": "Angré, Cocody",
-   "address": "Abidjan, Cocody, Angré extension entre le collège les Florianes et la paroisse Sainte Dorothée",
-   "lat": 5.4150655,
-   "lng": -3.9883338,
-   "geo_source": "exact",
-   "phones": [
-    "+2250779593884"
-   ],
-   "whatsapp": "+2250779593884",
-   "pharmacist": "Mme Yang Albertine Nebout",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ste-dorothee/"
-  },
   "pj_9271": {
    "name": "Pharmacie des Lagunes",
    "commune": "marcory",
@@ -5871,38 +3995,6 @@
    "pharmacist": "M. Ajami Akil Tarek",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-lagunes-marcory/"
   },
-  "pj_9383": {
-   "name": "Pharmacie racines",
-   "commune": "abobo",
-   "area": null,
-   "address": "Abidjan, Abobo, située entre Coopec Samanke et hôpital Abobo Banco sud",
-   "lat": 5.4127045,
-   "lng": -4.0098352,
-   "geo_source": "exact",
-   "phones": [
-    "+2250788773767"
-   ],
-   "whatsapp": "+2250103599045",
-   "pharmacist": "M. Brou Komenan Martin",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-racines/"
-  },
-  "pj_9657": {
-   "name": "Pharmacie St Joseph",
-   "commune": "cocody",
-   "area": "II Plateaux Vallons, Cocody",
-   "address": "Abidjan, Cocody, II Plateaux Vallons, face clinique les Bleuets, Rue des Jardins",
-   "lat": 5.3693406,
-   "lng": -3.9901229,
-   "geo_source": "exact",
-   "phones": [
-    "+2250779760577",
-    "+2250546000444",
-    "+2250142057576"
-   ],
-   "whatsapp": "+2250546000444",
-   "pharmacist": null,
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-st-joseph-ii-plateaux/"
-  },
   "pj_9896": {
    "name": "Pharmacie Centrale-Angré",
    "commune": "cocody",
@@ -5917,22 +4009,6 @@
    "whatsapp": null,
    "pharmacist": "M. Ouattara Progaphehe Issouf",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-centrale-angre/"
-  },
-  "un_7530888be2": {
-   "name": "Pharmacie El Rapha Pk 18",
-   "commune": "anyama",
-   "area": "Anyama",
-   "address": "ABOBO ANYAMA AU QUARTIER BOIS SEC, NON LOIN DE LA CITE CONCORDE",
-   "lat": 5.48292,
-   "lng": -4.05166,
-   "geo_source": "commune",
-   "phones": [
-    "+2252724473726",
-    "+2250500000687"
-   ],
-   "whatsapp": null,
-   "pharmacist": "M. Felix Martin Adou",
-   "source_url": null
   },
   "un_987481f77d": {
    "name": "Pharmacie Mariama d'Allokoi",
