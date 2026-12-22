@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T01:29:58Z",
+ "generated_at": "2026-12-22T08:40:05Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-22T01:29:58Z"
+   "fetched_at": "2026-12-22T08:40:05Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-22T01:29:57.974483+00:00"
+   "fetched_at": "2026-12-22T08:40:03.700882+00:00"
   }
  ],
  "weeks": [
@@ -2352,7 +2352,7 @@
     "+2252720228802",
     "+2250101628217"
    ],
-   "whatsapp": "+2250101628217",
+   "whatsapp": null,
    "pharmacist": "Mme Lassey Danielle",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-le-trefle/"
   },
