@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:49:20Z",
+ "generated_at": "2026-12-24T08:29:05Z",
  "weeks": [
   {
    "id": "2026-12-19",
@@ -79,12 +79,6 @@
     }
    ],
    "commune_mismatch": [
-    {
-     "name": "Pharmacie Sainte Adele",
-     "unppci": "treichville",
-     "registry": "yopougon",
-     "id": "pj_3168"
-    },
     {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
