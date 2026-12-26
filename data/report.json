@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25T23:32:27Z",
+ "generated_at": "2026-12-26T14:15:43Z",
  "weeks": [
   {
    "id": "2026-12-19",
    "entries": 121,
    "methods": {
-    "phone": 105,
-    "name": 14,
+    "phone": 104,
+    "name": 15,
     "phone+name": 1,
     "none": 1
    },
@@ -37,30 +37,14 @@
      "registry": "yopougon",
      "id": "pj_27977"
     }
-   ],
-   "crosscheck_pagesjaunes": {
-    "unppci": 121,
-    "pagesjaunes": 113,
-    "common": 113,
-    "only_unppci": [
-     "Pharmacie Akandje",
-     "Pharmacie Les 4 Saisons",
-     "Pharmacie Les Hortensias",
-     "Pharmacie Les Rosiers",
-     "Pharmacie Mariama d'Allokoi",
-     "Pharmacie Niangon Nord",
-     "Pharmacie de la Riviera",
-     "Pharmacie d’Alépé"
-    ],
-    "only_pagesjaunes": []
-   }
+   ]
   },
   {
    "id": "2026-12-26",
    "entries": 117,
    "methods": {
-    "phone": 100,
-    "name": 14,
+    "phone": 102,
+    "name": 12,
     "phone+name": 2,
     "none": 1
    },
@@ -91,7 +75,25 @@
      "registry": "yopougon",
      "id": "pj_28366"
     }
-   ]
+   ],
+   "crosscheck_pagesjaunes": {
+    "unppci": 117,
+    "pagesjaunes": 112,
+    "common": 110,
+    "only_unppci": [
+     "Pharmacie Biabou Mosquée",
+     "Pharmacie Fatima (Nouvelle)",
+     "Pharmacie Gabriel Gare",
+     "Pharmacie Val de grâce",
+     "Pharmacie Vie Divine d'Allokoi",
+     "Pharmacie de la bénédiction",
+     "Pharmacie du Phare"
+    ],
+    "only_pagesjaunes": [
+     "Pharmacie Saint Gabriel",
+     "Pharmacie la bénédiction"
+    ]
+   }
   }
  ],
  "documents": [

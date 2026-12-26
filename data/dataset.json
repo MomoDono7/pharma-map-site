@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T23:32:27Z",
+ "generated_at": "2026-12-26T14:15:43Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-25T23:32:27Z"
+   "fetched_at": "2026-12-26T14:15:43Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-25T23:32:27.562279+00:00"
+   "fetched_at": "2026-12-26T14:15:42.961628+00:00"
   }
  ],
  "weeks": [
@@ -2251,8 +2251,8 @@
    "commune": "treichville",
    "area": null,
    "address": "DANS L’AVENUE 8 RUE 22 BARREE A 300 M DE LA STATION SHELL IMMEUBLE NANAN YAMOUSSOU RUE 38",
-   "lat": 5.306008,
-   "lng": -4.0081051,
+   "lat": 5.30453,
+   "lng": -4.01021,
    "geo_source": "commune",
    "phones": [
     "+2252721242196"
@@ -2266,8 +2266,8 @@
    "commune": "treichville",
    "area": null,
    "address": "FACE AU CHU DE TREICHVILLE / ENTRE STATION BP ET IMPRIMERIE ABIDJAN CONTINU / I RUE DES BRASSEURS",
-   "lat": 5.306008,
-   "lng": -4.0081051,
+   "lat": 5.30453,
+   "lng": -4.01021,
    "geo_source": "commune",
    "phones": [
     "+2252721251725"
@@ -2280,7 +2280,7 @@
    "name": "Pharmacie du Levant",
    "commune": "treichville",
    "area": null,
-   "address": "TREICHVILLE AVENUE 19 RUE 13 / DERRIERE CHAWARMA TALAAT",
+   "address": "Abidjan, Treichville, Avenue 19 Rue 13",
    "lat": 5.3025424,
    "lng": -4.0102135,
    "geo_source": "exact",
@@ -2288,7 +2288,7 @@
     "+2252721528953",
     "+2250706991991"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250706991991",
    "pharmacist": "Mme Daou Emmanuelle épse Assaf",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-levant/"
   },
@@ -2296,15 +2296,16 @@
    "name": "Pharmacie La Grace",
    "commune": "treichville",
    "area": null,
-   "address": "RUE 12 AVENUE 14",
+   "address": "Abidjan, Treichville, rue 12 avenue 14",
    "lat": 5.3046149,
    "lng": -4.0116494,
    "geo_source": "exact",
    "phones": [
     "+2250101628329",
-    "+2252721522747"
+    "+2252721522747",
+    "+2250709889563"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250709889563",
    "pharmacist": "M. Koffi Akpolet Christian",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-grace/"
   },
@@ -2313,8 +2314,8 @@
    "commune": "treichville",
    "area": null,
    "address": "ENTREE MARCHE DE BELLEVILLE / FACE STATION PETRO IVOIRE",
-   "lat": 5.306008,
-   "lng": -4.0081051,
+   "lat": 5.30453,
+   "lng": -4.01021,
    "geo_source": "commune",
    "phones": [
     "+2252721245741"
@@ -2327,7 +2328,7 @@
    "name": "Nouvelle pharmacie des Banques",
    "commune": "plateau",
    "area": null,
-   "address": "AVENUE 16 LAMBLIN, IMMEUBLE SIGNAL EN FACE DE LA MAISON DU PATRONAT",
+   "address": "Abidjan, Plateau, rue des banques",
    "lat": 5.3208957,
    "lng": -4.0177964,
    "geo_source": "exact",
@@ -2336,7 +2337,7 @@
     "+2250700602523",
     "+2250506324274"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250506324274",
    "pharmacist": "Mme Kone Aminata",
    "source_url": "https://pagesjaunes.ci/listing/nouvelle-pharmacie-des-banques/"
   },
@@ -2344,7 +2345,7 @@
    "name": "Pharmacie le Trefle",
    "commune": "plateau",
    "area": null,
-   "address": "Abidjan, Plateau, Av. Noguès, angle Av. 7, résidences Noguès",
+   "address": "AV. NOGUES / ANGLE AV. 7 / RESIDENCE NOGUES",
    "lat": 5.317584,
    "lng": -4.0166332,
    "geo_source": "exact",
@@ -2352,7 +2353,7 @@
     "+2252720228802",
     "+2250101628217"
    ],
-   "whatsapp": "+2250101628217",
+   "whatsapp": null,
    "pharmacist": "Mme Lassey Danielle",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-le-trefle/"
   },
@@ -3409,8 +3410,8 @@
    "commune": "abobo",
    "area": null,
    "address": "ABOBO PLAQUE II / ENTRE LE MARCHE DE NUIT ET LE CARREFOUR DE LA PLAQUE II",
-   "lat": 5.4263155,
-   "lng": -4.0202247,
+   "lat": 5.43125,
+   "lng": -4.01533,
    "geo_source": "commune",
    "phones": [
     "+2250709899444",
