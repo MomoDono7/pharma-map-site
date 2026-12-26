@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:15:43Z",
+ "generated_at": "2026-12-26T22:52:51Z",
  "weeks": [
   {
    "id": "2026-12-19",
@@ -64,6 +64,12 @@
    ],
    "commune_mismatch": [
     {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "treichville",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    },
+    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -79,11 +85,12 @@
    "crosscheck_pagesjaunes": {
     "unppci": 117,
     "pagesjaunes": 112,
-    "common": 110,
+    "common": 109,
     "only_unppci": [
      "Pharmacie Biabou Mosquée",
      "Pharmacie Fatima (Nouvelle)",
      "Pharmacie Gabriel Gare",
+     "Pharmacie Ste Adèle",
      "Pharmacie Val de grâce",
      "Pharmacie Vie Divine d'Allokoi",
      "Pharmacie de la bénédiction",
@@ -91,6 +98,7 @@
     ],
     "only_pagesjaunes": [
      "Pharmacie Saint Gabriel",
+     "Pharmacie Sainte Adèle",
      "Pharmacie la bénédiction"
     ]
    }
