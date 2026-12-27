@@ -1,44 +1,6 @@
 {
- "generated_at": "2026-12-26T22:52:51Z",
+ "generated_at": "2026-12-27T14:39:25Z",
  "weeks": [
-  {
-   "id": "2026-12-19",
-   "entries": 121,
-   "methods": {
-    "phone": 104,
-    "name": 15,
-    "phone+name": 1,
-    "none": 1
-   },
-   "unmatched": [
-    {
-     "name": "Pharmacie Mariama d'Allokoi",
-     "commune": "yopougon",
-     "phones": [
-      "+2250798691355",
-      "+2250574692225"
-     ],
-     "id": "un_987481f77d",
-     "candidate": null,
-     "score": 0.58,
-     "page": 21
-    }
-   ],
-   "commune_mismatch": [
-    {
-     "name": "Pharmacie de Locodjoro Sarl",
-     "unppci": "attecoube",
-     "registry": "yopougon",
-     "id": "pj_3052"
-    },
-    {
-     "name": "Pharmacie Saint Aubin d'Agbayate",
-     "unppci": "attecoube",
-     "registry": "yopougon",
-     "id": "pj_27977"
-    }
-   ]
-  },
   {
    "id": "2026-12-26",
    "entries": 117,
@@ -64,12 +26,6 @@
    ],
    "commune_mismatch": [
     {
-     "name": "Pharmacie Sainte Adele",
-     "unppci": "treichville",
-     "registry": "yopougon",
-     "id": "pj_3168"
-    },
-    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -85,12 +41,11 @@
    "crosscheck_pagesjaunes": {
     "unppci": 117,
     "pagesjaunes": 112,
-    "common": 109,
+    "common": 110,
     "only_unppci": [
      "Pharmacie Biabou Mosquée",
      "Pharmacie Fatima (Nouvelle)",
      "Pharmacie Gabriel Gare",
-     "Pharmacie Ste Adèle",
      "Pharmacie Val de grâce",
      "Pharmacie Vie Divine d'Allokoi",
      "Pharmacie de la bénédiction",
@@ -98,7 +53,6 @@
     ],
     "only_pagesjaunes": [
      "Pharmacie Saint Gabriel",
-     "Pharmacie Sainte Adèle",
      "Pharmacie la bénédiction"
     ]
    }
@@ -142,14 +96,14 @@
   }
  ],
  "summary": {
-  "weeks": 2,
-  "pharmacies": 235,
+  "weeks": 1,
+  "pharmacies": 117,
   "geo": {
-   "exact": 227,
+   "exact": 115,
    "geocoded": 0,
-   "commune": 8,
+   "commune": 2,
    "None": 0
   },
-  "unmatched": 2
+  "unmatched": 1
  }
 }
