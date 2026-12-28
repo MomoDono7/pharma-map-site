@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T12:05:24Z",
+ "generated_at": "2026-12-28T17:52:45Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-28T12:05:24Z"
+   "fetched_at": "2026-12-28T17:52:45Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-28T12:05:23.618085+00:00"
+   "fetched_at": "2026-12-28T17:52:44.974272+00:00"
   }
  ],
  "weeks": [
