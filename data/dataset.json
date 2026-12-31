@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T15:16:47Z",
+ "generated_at": "2026-12-31T00:33:37Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2026-12-30T15:16:47Z"
+   "fetched_at": "2026-12-31T00:33:37Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2026-12-30T15:16:47.575491+00:00"
+   "fetched_at": "2026-12-31T00:33:36.982993+00:00"
   }
  ],
  "weeks": [
@@ -42,7 +42,6 @@
     "pj_26971",
     "pj_26973",
     "pj_26980",
-    "pj_26993",
     "pj_2710",
     "pj_27404",
     "pj_2759",
@@ -82,6 +81,7 @@
     "pj_3137",
     "pj_3148",
     "pj_3156",
+    "pj_3168",
     "pj_3175",
     "pj_3199",
     "pj_3203",
@@ -438,22 +438,6 @@
    "whatsapp": "+2250759484049",
    "pharmacist": "M. Seri Zoko Ambroise",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-le-rocher/"
-  },
-  "pj_26993": {
-   "name": "Pharmacie Sainte Adèle",
-   "commune": "treichville",
-   "area": null,
-   "address": "Abidjan, Treichville facade arrière du marché de Belleville / cote friperie non loin du supermarché Bon prix – pont voltaire",
-   "lat": 5.2920877,
-   "lng": -4.013361,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721254700",
-    "+2250584044446"
-   ],
-   "whatsapp": "+2250584044446",
-   "pharmacist": "Mme Abouya Yayo Mireille",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-adele/"
   },
   "pj_2710": {
    "name": "Pharmacie B.S.A",
@@ -1085,6 +1069,22 @@
    "whatsapp": "+2250709889563",
    "pharmacist": "M. Koffi Akpolet Christian",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-grace/"
+  },
+  "pj_3168": {
+   "name": "Pharmacie Ste Adèle",
+   "commune": "yopougon",
+   "area": null,
+   "address": "Abidjan, Treichville, façade arrière du marché de Belleville, côté friperie non loin du supermarché Bon prix – pont voltaire.",
+   "lat": 5.3039488,
+   "lng": -3.9961224,
+   "geo_source": "exact",
+   "phones": [
+    "+2252721254700",
+    "+2250584044446"
+   ],
+   "whatsapp": "+2250584044446",
+   "pharmacist": "Mme Abouya Yayo Mireille",
+   "source_url": "https://pagesjaunes.ci/listing/pharmacie-ste-adele/"
   },
   "pj_3175": {
    "name": "Nouvelle pharmacie des Banques",
