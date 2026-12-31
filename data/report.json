@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:33:37Z",
+ "generated_at": "2026-12-31T08:33:40Z",
  "weeks": [
   {
    "id": "2026-12-26",
@@ -26,12 +26,6 @@
    ],
    "commune_mismatch": [
     {
-     "name": "Pharmacie Sainte Adele",
-     "unppci": "treichville",
-     "registry": "yopougon",
-     "id": "pj_3168"
-    },
-    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -47,12 +41,11 @@
    "crosscheck_pagesjaunes": {
     "unppci": 117,
     "pagesjaunes": 112,
-    "common": 109,
+    "common": 110,
     "only_unppci": [
      "Pharmacie Biabou Mosquée",
      "Pharmacie Fatima (Nouvelle)",
      "Pharmacie Gabriel Gare",
-     "Pharmacie Ste Adèle",
      "Pharmacie Val de grâce",
      "Pharmacie Vie Divine d'Allokoi",
      "Pharmacie de la bénédiction",
@@ -60,10 +53,235 @@
     ],
     "only_pagesjaunes": [
      "Pharmacie Saint Gabriel",
-     "Pharmacie Sainte Adèle",
      "Pharmacie la bénédiction"
     ]
    }
+  },
+  {
+   "id": "2027-01-02",
+   "entries": 117,
+   "methods": {
+    "phone": 104,
+    "name": 12,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Mariama d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250798691355",
+      "+2250574692225"
+     ],
+     "id": "un_987481f77d",
+     "candidate": null,
+     "score": 0.58,
+     "page": 7
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Belleville",
+     "unppci": "anyama",
+     "registry": "adjame",
+     "id": "pj_29675"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-09",
+   "entries": 121,
+   "methods": {
+    "phone": 104,
+    "name": 12,
+    "none": 4,
+    "name-global": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie El Rapha Pk 18",
+     "commune": "anyama",
+     "phones": [
+      "+2252724473726",
+      "+2250500000687"
+     ],
+     "id": "un_7530888be2",
+     "candidate": null,
+     "score": 0.62,
+     "page": 8
+    },
+    {
+     "name": "Pharmacie Ehouo Se (Ex Niacadie)",
+     "commune": "plateau",
+     "phones": [
+      "+2252720217068",
+      "+2250757899201"
+     ],
+     "id": "un_2e782a54f6",
+     "candidate": "Pharmacie Ehouo",
+     "score": 0.77,
+     "page": 13
+    },
+    {
+     "name": "Pharmacie Vie Divine d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250705757690",
+      "+2250501192323"
+     ],
+     "id": "un_b8120bd55f",
+     "candidate": null,
+     "score": 0.55,
+     "page": 14
+    },
+    {
+     "name": "Pharmacie Vitalite (Ex Paloma)",
+     "commune": "yopougon",
+     "phones": [
+      "+2250100537345"
+     ],
+     "id": "un_e078567cbf",
+     "candidate": null,
+     "score": 0.62,
+     "page": 14
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-16",
+   "entries": 119,
+   "methods": {
+    "phone": 101,
+    "name": 14,
+    "phone+name": 1,
+    "none": 3
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Chicaya / Succ. Chicaya",
+     "commune": "plateau",
+     "phones": [
+      "+2252720213340"
+     ],
+     "id": "un_f6a4a5fbc8",
+     "candidate": null,
+     "score": 0.52,
+     "page": 20
+    },
+    {
+     "name": "Pharmacie Mariama d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250798691355",
+      "+2250574692225"
+     ],
+     "id": "un_987481f77d",
+     "candidate": null,
+     "score": 0.58,
+     "page": 21
+    },
+    {
+     "name": "Pharmacie Tre Segui et Marie",
+     "commune": "yopougon",
+     "phones": [
+      "+2250564501232"
+     ],
+     "id": "un_6e41c7b559",
+     "candidate": null,
+     "score": 0.55,
+     "page": 21
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie de Locodjoro Sarl",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3052"
+    },
+    {
+     "name": "Pharmacie Saint Aubin d'Agbayate",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_27977"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-23",
+   "entries": 120,
+   "methods": {
+    "phone": 99,
+    "name": 20,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Vie Divine d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250705757690",
+      "+2250501192323"
+     ],
+     "id": "un_b8120bd55f",
+     "candidate": null,
+     "score": 0.55,
+     "page": 28
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie d'Abobodoume",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_3049"
+    },
+    {
+     "name": "Pharmacie Mere de Graces",
+     "unppci": "attecoube",
+     "registry": "yopougon",
+     "id": "pj_28366"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-30",
+   "entries": 120,
+   "methods": {
+    "phone": 104,
+    "name": 15,
+    "none": 1
+   },
+   "unmatched": [
+    {
+     "name": "Pharmacie Vie Divine d'Allokoi",
+     "commune": "yopougon",
+     "phones": [
+      "+2250705757690",
+      "+2250501192323"
+     ],
+     "id": "un_b8120bd55f",
+     "candidate": null,
+     "score": 0.55,
+     "page": 35
+    }
+   ],
+   "commune_mismatch": [
+    {
+     "name": "Pharmacie Belleville",
+     "unppci": "anyama",
+     "registry": "adjame",
+     "id": "pj_29675"
+    }
+   ]
   }
  ],
  "documents": [
@@ -101,17 +319,36 @@
     "p.17 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
     "p.17 sans téléphone : PHCIE VILLENEUVE"
    ]
+  },
+  {
+   "document": "garde-janvier-2027.pdf",
+   "sha256": "813a6651dd1db86181e3a438d5c0359c6fdd70d31f978fef3c8c864ae777b049",
+   "weeks": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "warnings": [
+    "p.3 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.4 sans téléphone : PHCIE ANGRE",
+    "p.16 sans téléphone : PHCIE SANTE PLUS WILLIAMSVILLE (EX RAPHA)",
+    "p.17 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'",
+    "p.21 sans téléphone : PHCIE ST HERMANN",
+    "p.31 entrée sans préfixe PHCIE, reconnue : 'ST SYLVESTRE / M. M’POUE CARLOS – TEL. 27 22 51 96 96/ 07 58'"
+   ]
   }
  ],
  "summary": {
-  "weeks": 1,
-  "pharmacies": 117,
+  "weeks": 6,
+  "pharmacies": 560,
   "geo": {
-   "exact": 115,
+   "exact": 535,
    "geocoded": 0,
-   "commune": 2,
+   "commune": 25,
    "None": 0
   },
-  "unmatched": 1
+  "unmatched": 11
  }
 }

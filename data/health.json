@@ -1,8 +1,8 @@
 {
  "ok": true,
- "published_at": "2026-12-31T00:33:51Z",
- "generated_at": "2026-12-31T00:33:37Z",
- "publisher": "github-actions",
+ "published_at": "2026-12-31T08:34:18Z",
+ "generated_at": "2026-12-31T08:33:40Z",
+ "publisher": "pc",
  "week": {
   "valid_from": "2026-12-26",
   "valid_to": "2027-01-01",
@@ -10,6 +10,12 @@
  },
  "pharmacies": 117,
  "collected": 117,
- "weeks_ahead": [],
+ "weeks_ahead": [
+  "2027-01-02",
+  "2027-01-09",
+  "2027-01-16",
+  "2027-01-23",
+  "2027-01-30"
+ ],
  "carried_over": {}
 }
