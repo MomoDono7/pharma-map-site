@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-02T00:48:05Z",
+ "generated_at": "2027-01-02T14:33:50Z",
  "weeks": [
   {
    "id": "2026-12-26",
    "entries": 117,
    "methods": {
-    "phone": 102,
-    "name": 12,
+    "phone": 100,
+    "name": 14,
     "phone+name": 2,
     "none": 1
    },
@@ -26,6 +26,12 @@
    ],
    "commune_mismatch": [
     {
+     "name": "Pharmacie Sainte Adele",
+     "unppci": "treichville",
+     "registry": "yopougon",
+     "id": "pj_3168"
+    },
+    {
      "name": "Pharmacie d'Abobodoume",
      "unppci": "attecoube",
      "registry": "yopougon",
@@ -37,32 +43,14 @@
      "registry": "yopougon",
      "id": "pj_28366"
     }
-   ],
-   "crosscheck_pagesjaunes": {
-    "unppci": 117,
-    "pagesjaunes": 112,
-    "common": 110,
-    "only_unppci": [
-     "Pharmacie Biabou Mosquée",
-     "Pharmacie Fatima (Nouvelle)",
-     "Pharmacie Gabriel Gare",
-     "Pharmacie Val de grâce",
-     "Pharmacie Vie Divine d'Allokoi",
-     "Pharmacie de la bénédiction",
-     "Pharmacie du Phare"
-    ],
-    "only_pagesjaunes": [
-     "Pharmacie Saint Gabriel",
-     "Pharmacie la bénédiction"
-    ]
-   }
+   ]
   },
   {
    "id": "2027-01-02",
    "entries": 117,
    "methods": {
-    "phone": 104,
-    "name": 12,
+    "phone": 106,
+    "name": 10,
     "none": 1
    },
    "unmatched": [
@@ -86,7 +74,23 @@
      "registry": "adjame",
      "id": "pj_29675"
     }
-   ]
+   ],
+   "crosscheck_pagesjaunes": {
+    "unppci": 117,
+    "pagesjaunes": 109,
+    "common": 109,
+    "only_unppci": [
+     "Grande pharmacie du Dokui",
+     "Pharmacie 7 Lys",
+     "Pharmacie Atlantique",
+     "Pharmacie Azito",
+     "Pharmacie Climbie",
+     "Pharmacie Havila",
+     "Pharmacie Mariama d'Allokoi",
+     "Pharmacie des grâces"
+    ],
+    "only_pagesjaunes": []
+   }
   },
   {
    "id": "2027-01-09",
@@ -323,9 +327,9 @@
  ],
  "summary": {
   "weeks": 6,
-  "pharmacies": 560,
+  "pharmacies": 559,
   "geo": {
-   "exact": 535,
+   "exact": 534,
    "geocoded": 0,
    "commune": 25,
    "None": 0

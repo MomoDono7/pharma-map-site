@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T00:48:05Z",
+ "generated_at": "2027-01-02T14:33:50Z",
  "region": "cote-divoire",
  "sources": [
   {
    "id": "unppci",
    "label": "UNPPCI — tour de garde officiel",
    "url": "https://www.unppci.org/",
-   "fetched_at": "2027-01-02T00:48:05Z"
+   "fetched_at": "2027-01-02T14:33:50Z"
   },
   {
    "id": "pagesjaunes",
    "label": "Pages Jaunes Côte d'Ivoire (positions, WhatsApp)",
    "url": "https://pagesjaunes.ci",
-   "fetched_at": "2027-01-02T00:48:05.184236+00:00"
+   "fetched_at": "2027-01-02T14:33:49.944424+00:00"
   }
  ],
  "weeks": [
@@ -42,7 +42,6 @@
     "pj_26971",
     "pj_26973",
     "pj_26980",
-    "pj_26993",
     "pj_2710",
     "pj_27404",
     "pj_2759",
@@ -82,6 +81,7 @@
     "pj_3137",
     "pj_3148",
     "pj_3156",
+    "pj_3168",
     "pj_3175",
     "pj_3199",
     "pj_3203",
@@ -1860,22 +1860,6 @@
    "whatsapp": "+2250102482222",
    "pharmacist": "M. Dosso El Omar",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-roche/"
-  },
-  "pj_26993": {
-   "name": "Pharmacie Sainte Adèle",
-   "commune": "treichville",
-   "area": null,
-   "address": "Abidjan, Treichville facade arrière du marché de Belleville / cote friperie non loin du supermarché Bon prix – pont voltaire",
-   "lat": 5.2920877,
-   "lng": -4.013361,
-   "geo_source": "exact",
-   "phones": [
-    "+2252721254700",
-    "+2250584044446"
-   ],
-   "whatsapp": "+2250584044446",
-   "pharmacist": "Mme Abouya Yayo Mireille",
-   "source_url": "https://pagesjaunes.ci/listing/pharmacie-sainte-adele/"
   },
   "pj_2700": {
    "name": "Pharmacie Emeraude",
@@ -5389,7 +5373,7 @@
    "name": "Pharmacie du Levant",
    "commune": "treichville",
    "area": null,
-   "address": "Abidjan, Treichville, Avenue 19 Rue 13",
+   "address": "TREICHVILLE AVENUE 19 RUE 13 / DERRIERE CHAWARMA TALAAT",
    "lat": 5.3025424,
    "lng": -4.0102135,
    "geo_source": "exact",
@@ -5397,7 +5381,7 @@
     "+2252721528953",
     "+2250706991991"
    ],
-   "whatsapp": "+2250706991991",
+   "whatsapp": null,
    "pharmacist": "Mme Daou Emmanuelle épse Assaf",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-du-levant/"
   },
@@ -5468,16 +5452,15 @@
    "name": "Pharmacie La Grace",
    "commune": "treichville",
    "area": null,
-   "address": "Abidjan, Treichville, rue 12 avenue 14",
+   "address": "RUE 12 AVENUE 14",
    "lat": 5.3046149,
    "lng": -4.0116494,
    "geo_source": "exact",
    "phones": [
     "+2250101628329",
-    "+2252721522747",
-    "+2250709889563"
+    "+2252721522747"
    ],
-   "whatsapp": "+2250709889563",
+   "whatsapp": null,
    "pharmacist": "M. Koffi Akpolet Christian",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-la-grace/"
   },
@@ -5552,13 +5535,14 @@
    "lng": -3.9961224,
    "geo_source": "exact",
    "phones": [
+    "+2252721254700",
+    "+2250584044446",
     "+2250758845125",
     "+2250544712131",
-    "+2250101026768",
-    "+2252721254700"
+    "+2250101026768"
    ],
    "whatsapp": "+2250584044446",
-   "pharmacist": "M. Yayo Sagou Patrick Olivier",
+   "pharmacist": "Mme Abouya Yayo Mireille",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-ste-adele/"
   },
   "pj_3172": {
@@ -5581,7 +5565,7 @@
    "name": "Nouvelle pharmacie des Banques",
    "commune": "plateau",
    "area": null,
-   "address": "Abidjan, Plateau, rue des banques",
+   "address": "AVENUE 16 LAMBLIN, IMMEUBLE SIGNAL EN FACE DE LA MAISON DU PATRONAT",
    "lat": 5.3208957,
    "lng": -4.0177964,
    "geo_source": "exact",
@@ -5590,7 +5574,7 @@
     "+2250700602523",
     "+2250506324274"
    ],
-   "whatsapp": "+2250506324274",
+   "whatsapp": null,
    "pharmacist": "Mme Kone Aminata",
    "source_url": "https://pagesjaunes.ci/listing/nouvelle-pharmacie-des-banques/"
   },
@@ -6933,7 +6917,7 @@
    "name": "Grande pharmacie des arts",
    "commune": "cocody",
    "area": "Centre, Cocody",
-   "address": "CENTRE COMMERCIAL DE LA CITE DES ARTS",
+   "address": "Abidjan, Cocody, centre commercial de la cité des arts",
    "lat": 5.3441275,
    "lng": -3.99924,
    "geo_source": "exact",
@@ -6941,7 +6925,7 @@
     "+2252722449356",
     "+2250102041711"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250102041711",
    "pharmacist": "M.colomb Felix",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-des-arts/"
   },
@@ -9602,7 +9586,7 @@
    "name": "Pharmacie Koralie",
    "commune": "plateau",
    "area": null,
-   "address": "BD DE LA REPUBLIQUE / IMMEUBLE JECEDA FACE GROUPE PIGIER",
+   "address": "Pharmacie Koralie, Boulevard de la Republique, Abidjan, Côte d'Ivoire",
    "lat": 5.325042,
    "lng": -4.0194159,
    "geo_source": "exact",
@@ -9611,7 +9595,7 @@
     "+2250709561111",
     "+2250152832121"
    ],
-   "whatsapp": null,
+   "whatsapp": "+2250709561111",
    "pharmacist": "M. Kokora Guillaume",
    "source_url": "https://pagesjaunes.ci/listing/pharmacie-koralie/"
   },
