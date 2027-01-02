@@ -1,17 +1,16 @@
 {
  "ok": true,
- "published_at": "2027-01-01T15:54:29Z",
- "generated_at": "2027-01-01T15:54:13Z",
+ "published_at": "2027-01-02T00:48:20Z",
+ "generated_at": "2027-01-02T00:48:05Z",
  "publisher": "github-actions",
  "week": {
-  "valid_from": "2026-12-26",
-  "valid_to": "2027-01-01",
+  "valid_from": "2027-01-02",
+  "valid_to": "2027-01-08",
   "source": "unppci"
  },
  "pharmacies": 117,
  "collected": 117,
  "weeks_ahead": [
-  "2027-01-02",
   "2027-01-09",
   "2027-01-16",
   "2027-01-23",
